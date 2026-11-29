@@ -7113,6 +7113,21 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-11-28 23:26:12",
+        "luogo": "Lonate pozzolo (va)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-28 23:26:00",
+        "luogo": "Ferno",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-28 23:26:00",
+        "luogo": "Ferno",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
         "data": "2026-11-26 13:08:28",
         "luogo": "",
         "stato": "Consegnato al corriere finale"
@@ -7185,12 +7200,12 @@
       {
         "data": "2026-11-19 11:04:41",
         "luogo": "",
-        "stato": "Informazioni elettroniche della merce ricevute"
+        "stato": "Dati della spedizione ricevuti"
       },
       {
         "data": "2026-11-19 11:04:41",
         "luogo": "",
-        "stato": "Dati della spedizione ricevuti"
+        "stato": "Informazioni elettroniche della merce ricevute"
       }
     ],
     "eventi_corriere": [
