@@ -8568,6 +8568,21 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-11-29 22:46:43",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
+        "data": "2026-11-28 15:46:10",
+        "luogo": "",
+        "stato": "Arrivo in Italia previsto: 30 novembre"
+      },
+      {
+        "data": "2026-11-28 15:45:08",
+        "luogo": "",
+        "stato": "Partenza del volo prevista il 29 novembre"
+      },
+      {
         "data": "2026-11-26 20:06:53",
         "luogo": "",
         "stato": "Merce consegnata alla compagnia aerea"
@@ -8600,12 +8615,12 @@
       {
         "data": "2026-11-23 09:14:59",
         "luogo": "",
-        "stato": "Dati della spedizione ricevuti"
+        "stato": "Informazioni elettroniche della merce ricevute"
       },
       {
         "data": "2026-11-23 09:14:59",
         "luogo": "",
-        "stato": "Informazioni elettroniche della merce ricevute"
+        "stato": "Dati della spedizione ricevuti"
       }
     ],
     "eventi_corriere": []
