@@ -7501,6 +7501,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-11-29 16:25:29",
+        "luogo": "FCO",
+        "stato": "Sdoganamento completato"
+      },
+      {
         "data": "2026-11-27 10:09:25",
         "luogo": "FCO",
         "stato": "Arrivato al deposito doganale"
