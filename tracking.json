@@ -10522,11 +10522,11 @@
     "eventi_corriere": []
   },
   "CSC-2026-0570": {
-    "stato": "in_lavorazione",
-    "data_spedizione": "",
+    "stato": "spedito",
+    "data_spedizione": "2026-11-30",
     "data_consegna": "",
-    "corriere": "",
-    "tracking": "",
+    "corriere": "DHL",
+    "tracking": "CR439472126DE",
     "corriere_2": "",
     "tracking_2": "",
     "corriere_3": "",
@@ -10535,10 +10535,19 @@
     "tracking_4": "",
     "corriere_5": "",
     "tracking_5": "",
-    "foto": [],
+    "foto": [
+      "f938aa5e83c685dac7ed9564.enc",
+      "c3461510e8a559ec8e1fdef7.enc"
+    ],
     "tracking_cina": "",
     "fornitore": "",
-    "eventi_cina": [],
+    "eventi_cina": [
+      {
+        "data": "2026-11-29 00:49:32",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
     "eventi_corriere": []
   },
   "CSC-2026-0572": {
