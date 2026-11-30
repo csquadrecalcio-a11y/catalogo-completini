@@ -1598,19 +1598,29 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-11-12 21:32:17",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
         "data": "2026-11-12 18:25:23",
-        "luogo": "Nettuno (rm)",
+        "luogo": "",
         "stato": "In consegna, la spedizione è in consegna"
       },
       {
-        "data": "2026-11-12 11:36:20",
-        "luogo": "Fiumicino (rm)",
-        "stato": "In transito"
+        "data": "2026-11-12 18:25:23",
+        "luogo": "",
+        "stato": "In consegna"
       },
       {
         "data": "2026-11-12 11:36:20",
         "luogo": "Fiumicino (rm)",
         "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-12 11:36:20",
+        "luogo": "Fiumicino (rm)",
+        "stato": "In transito"
       },
       {
         "data": "2026-11-11 15:42:00",
@@ -1625,7 +1635,7 @@
       {
         "data": "2026-11-09 09:04:40",
         "luogo": "",
-        "stato": "Trasferito al corriere destinazionetransferred"
+        "stato": "Trasferito al corriere destinazione"
       },
       {
         "data": "2026-11-06 23:55:55",
@@ -1671,12 +1681,12 @@
     "eventi_corriere": [
       {
         "data": "2026-11-12 14:32",
-        "luogo": "dalla sede operativa di NETTUNO (RM)",
+        "luogo": "",
         "stato": "La spedizione è stata consegnata"
       },
       {
         "data": "2026-11-12 11:25",
-        "luogo": "NETTUNO (RM)",
+        "luogo": "",
         "stato": "La spedizione è in consegna"
       },
       {
