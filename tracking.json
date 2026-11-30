@@ -10006,6 +10006,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-01 04:47:40",
+        "luogo": "",
+        "stato": "Merce consegnata alla compagnia aerea"
+      },
+      {
         "data": "2026-12-01 03:48:16",
         "luogo": "",
         "stato": "Sdoganamento all'export completato"
