@@ -10464,6 +10464,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-11-30 12:47:00",
+        "luogo": "",
+        "stato": "Volo partito, 30"
+      },
+      {
         "data": "2026-11-28 20:00:00",
         "luogo": "",
         "stato": "Volo programmato, previsto il 30"
