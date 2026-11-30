@@ -8673,6 +8673,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-11-30 19:47:10",
+        "luogo": "FCO",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
         "data": "2026-11-29 22:46:43",
         "luogo": "",
         "stato": "Il volo è decollato"
