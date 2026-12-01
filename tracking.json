@@ -7079,9 +7079,9 @@
     ]
   },
   "CSC-2026-0493": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-19",
-    "data_consegna": "",
+    "data_consegna": "2026-12-01 15:58:53",
     "corriere": "Poste Italiane",
     "tracking": "9C2307J806779",
     "corriere_2": "Poste Italiane",
@@ -7093,9 +7093,9 @@
     "corriere_5": "",
     "tracking_5": "",
     "foto": [
-      "sped_493_1_cbd47f93.jpg",
-      "sped_493_2_829ff902.jpg",
-      "sped_493_4_f72f6d69.jpg"
+      "2ec3096c10e63df3ab8e7f70.enc",
+      "f71be76a1e2fe5fea4306b66.enc",
+      "4453d5ae2d701a5e6868201a.enc"
     ],
     "tracking_cina": "",
     "fornitore": "",
@@ -7243,8 +7243,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-01 02:10",
-        "luogo": "VARESE (VA)",
+        "data": "2026-12-01 13:59",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-01 10:41",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-01 09:12",
+        "luogo": "SARONNO (VA)",
         "stato": "La spedizione è in transito"
       }
     ]
