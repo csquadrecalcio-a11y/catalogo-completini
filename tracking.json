@@ -7101,9 +7101,24 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-01 16:12:38",
+        "luogo": "Saronno (va)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-01 14:48:00",
+        "luogo": "Varese",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-01 09:10:40",
         "luogo": "Varese (va)",
         "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-01 07:56:00",
+        "luogo": "Milano",
+        "stato": "In transito nella rete di Poste Italiane"
       },
       {
         "data": "2026-11-30 22:14:00",
