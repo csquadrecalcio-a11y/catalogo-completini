@@ -7611,6 +7611,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-01 11:24:10",
+        "luogo": "",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-11-30 00:24:28",
+        "luogo": "FCO",
+        "stato": "In transito to final service provider"
+      },
+      {
         "data": "2026-11-29 16:25:29",
         "luogo": "FCO",
         "stato": "Sdoganamento completato"
