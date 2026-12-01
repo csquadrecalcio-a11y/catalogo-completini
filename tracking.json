@@ -10541,6 +10541,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-01 18:00:00",
+        "luogo": "",
+        "stato": "Volo programmato, previsto il 3"
+      },
+      {
         "data": "2026-12-01 17:30:00",
         "luogo": "",
         "stato": "Aggiornamento dal corriere"
