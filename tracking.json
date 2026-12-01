@@ -7260,7 +7260,7 @@
     ]
   },
   "CSC-2026-0494": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-19",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -7412,6 +7412,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-01 11:57",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-01 08:22",
         "luogo": "PAVIA (PV)",
