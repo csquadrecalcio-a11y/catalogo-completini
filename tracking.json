@@ -10568,6 +10568,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-01 08:26:33",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
         "data": "2026-11-29 00:49:32",
         "luogo": "",
         "stato": "Dati della spedizione ricevuti"
