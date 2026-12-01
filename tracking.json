@@ -7271,6 +7271,21 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-01 15:22:00",
+        "luogo": "",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-12-01 15:22:00",
+        "luogo": "Pavia (pv)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-01 11:18:00",
+        "luogo": "Peschiera borromeo",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-01 05:50:41",
         "luogo": "Peschiera borromeo (mi)",
         "stato": "In transito, la spedizione è in transito"
