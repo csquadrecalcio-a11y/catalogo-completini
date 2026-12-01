@@ -10647,6 +10647,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-11-30 19:17:00",
+        "luogo": "AMS",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
         "data": "2026-11-30 12:47:00",
         "luogo": "",
         "stato": "Volo partito, 30"
