@@ -9168,6 +9168,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-01 22:58:00",
+        "luogo": "Bentivoglio (bo)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-11-29 07:55:22",
         "luogo": "AMS",
         "stato": "Trasferito al corriere destinazione"
@@ -9213,7 +9218,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-01 15:58",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0535": {
     "stato": "spedito",
