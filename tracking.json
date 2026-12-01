@@ -8605,7 +8605,7 @@
     "data_spedizione": "2026-11-25",
     "data_consegna": "",
     "corriere": "Poste Italiane",
-    "tracking": "5P73D10226815ł",
+    "tracking": "5P73D10226815",
     "corriere_2": "",
     "tracking_2": "",
     "corriere_3": "",
@@ -8619,7 +8619,43 @@
     ],
     "tracking_cina": "",
     "fornitore": "",
-    "eventi_cina": [],
+    "eventi_cina": [
+      {
+        "data": "2026-11-28 08:24:00",
+        "luogo": "AMS",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
+        "data": "2026-11-28 04:11:00",
+        "luogo": "",
+        "stato": "Volo partito, 28"
+      },
+      {
+        "data": "2026-11-26 20:05:00",
+        "luogo": "",
+        "stato": "Volo programmato, previsto il 28"
+      },
+      {
+        "data": "2026-11-26 18:30:00",
+        "luogo": "",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
+        "data": "2026-11-26 18:03:04",
+        "luogo": "",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
+        "data": "2026-11-26 09:22:04",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-11-26 02:52:05",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
     "eventi_corriere": []
   },
   "CSC-2026-0530": {
