@@ -8393,9 +8393,9 @@
     ]
   },
   "CSC-2026-0522": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-22",
-    "data_consegna": "",
+    "data_consegna": "2026-12-02 18:15:35",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10192659",
     "corriere_2": "",
@@ -8412,6 +8412,16 @@
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [
+      {
+        "data": "2026-12-02 20:04:16",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-02 17:32:09",
+        "luogo": "Brescia (bs)",
+        "stato": "In transito"
+      },
       {
         "data": "2026-12-01 22:53:00",
         "luogo": "Bentivoglio (bo)",
@@ -8465,8 +8475,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-01 15:53",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-02 15:45",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-02 13:04",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-02 10:32",
+        "luogo": "BRESCIA (BS)",
         "stato": "La spedizione è in transito"
       }
     ]
