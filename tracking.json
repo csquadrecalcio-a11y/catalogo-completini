@@ -9156,6 +9156,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-02 08:50:37",
+        "luogo": "Roma (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-02 06:23:17",
+        "luogo": "Roma (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-11-29 11:00:00",
         "luogo": "AMS",
         "stato": "Trasferito al corriere destinazione"
