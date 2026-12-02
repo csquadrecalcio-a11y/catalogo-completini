@@ -8919,6 +8919,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 00:00:14",
+        "luogo": "Elmas (ca)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-01 20:08:00",
         "luogo": "Bentivoglio (bo)",
         "stato": "In transito, la spedizione è in transito"
@@ -8976,8 +8981,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-01 13:08",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-02 17:00",
+        "luogo": "ELMAS (CA)",
         "stato": "La spedizione è in transito"
       }
     ]
