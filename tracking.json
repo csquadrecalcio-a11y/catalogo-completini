@@ -6180,7 +6180,7 @@
     ]
   },
   "CSC-2026-0486": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-14",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -6313,6 +6313,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-02 10:01",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-02 06:33",
         "luogo": "NAPOLI (NA)",
