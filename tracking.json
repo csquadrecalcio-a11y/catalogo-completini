@@ -9164,6 +9164,11 @@
     ],
     "eventi_corriere": [
       {
+        "data": "2026-12-02 14:47",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
         "data": "2026-12-02 01:50",
         "luogo": "ROMA (RM)",
         "stato": "La spedizione è in transito"
