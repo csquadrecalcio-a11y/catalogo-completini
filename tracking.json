@@ -7011,6 +7011,26 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-02 02:17:00",
+        "luogo": "Burago di molgora",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-12-01 23:02:41",
+        "luogo": "Centro Operativo Postale",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-01 18:36:00",
+        "luogo": "Ferno",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-12-01 18:35:00",
+        "luogo": "Ferno",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
         "data": "2026-11-27 14:04:05",
         "luogo": "",
         "stato": "Consegnato al corriere finale"
@@ -7093,8 +7113,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-01 16:02",
-        "luogo": "Centro Operativo Postale",
+        "data": "2026-12-02 04:37",
+        "luogo": "PAVIA (PV)",
         "stato": "La spedizione è in transito"
       }
     ]
