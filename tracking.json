@@ -6386,6 +6386,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-02 00:41:00",
+        "luogo": "Napoli",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-11-27 11:54:32",
         "luogo": "Napoli (na)",
         "stato": "In transito, la spedizione è in transito"
@@ -6493,7 +6498,7 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-01 17:41",
+        "data": "2026-12-02 06:33",
         "luogo": "NAPOLI (NA)",
         "stato": "La spedizione è in transito"
       }
