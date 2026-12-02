@@ -8921,6 +8921,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-02 12:00:50",
+        "luogo": "FCO",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-12-01 12:19:08",
+        "luogo": "FCO",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
         "data": "2026-11-30 19:47:10",
         "luogo": "FCO",
         "stato": "Arrivato all'aeroporto di destinazione"
@@ -8973,12 +8983,12 @@
       {
         "data": "2026-11-23 09:14:59",
         "luogo": "",
-        "stato": "Informazioni elettroniche della merce ricevute"
+        "stato": "Dati della spedizione ricevuti"
       },
       {
         "data": "2026-11-23 09:14:59",
         "luogo": "",
-        "stato": "Dati della spedizione ricevuti"
+        "stato": "Informazioni elettroniche della merce ricevute"
       }
     ],
     "eventi_corriere": []
