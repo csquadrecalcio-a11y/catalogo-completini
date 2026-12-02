@@ -8757,9 +8757,19 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-02 10:26:00",
+        "luogo": "DE",
+        "stato": "Lavorato nel centro di smistamento per l'estero"
+      },
+      {
         "data": "2026-12-01 23:39:00",
         "luogo": "DE",
         "stato": "Lavorato nel centro di smistamento di partenza"
+      },
+      {
+        "data": "2026-11-30 14:00:00",
+        "luogo": "AMS",
+        "stato": "Trasferito al corriere destinazione"
       },
       {
         "data": "2026-11-30 12:36:00",
