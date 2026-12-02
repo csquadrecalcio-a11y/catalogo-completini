@@ -6811,7 +6811,7 @@
     ]
   },
   "CSC-2026-0491": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-16",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -6934,7 +6934,12 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-02 04:37",
+        "data": "2026-12-02 12:12",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-02 07:26",
         "luogo": "PAVIA (PV)",
         "stato": "La spedizione è in transito"
       }
