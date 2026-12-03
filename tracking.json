@@ -10831,6 +10831,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 19:41:29",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
         "data": "2026-12-01 04:47:40",
         "luogo": "",
         "stato": "Merce consegnata alla compagnia aerea"
@@ -10873,12 +10878,12 @@
       {
         "data": "2026-11-27 08:23:37",
         "luogo": "",
-        "stato": "Dati della spedizione ricevuti"
+        "stato": "Informazioni elettroniche della merce ricevute"
       },
       {
         "data": "2026-11-27 08:23:37",
         "luogo": "",
-        "stato": "Informazioni elettroniche della merce ricevute"
+        "stato": "Dati della spedizione ricevuti"
       }
     ],
     "eventi_corriere": []
