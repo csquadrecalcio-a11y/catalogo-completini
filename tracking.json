@@ -9349,6 +9349,21 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 20:04:57",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-03 19:36:46",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-01 22:58:00",
+        "luogo": "Bentivoglio (bo)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-01 22:58:00",
         "luogo": "Bentivoglio (bo)",
         "stato": "In transito, la spedizione è in transito"
@@ -9400,6 +9415,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-03 13:04",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-03 12:36",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-01 15:58",
         "luogo": "BENTIVOGLIO (BO)",
