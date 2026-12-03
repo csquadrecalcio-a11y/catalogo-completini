@@ -6591,9 +6591,9 @@
     ]
   },
   "CSC-2026-0490": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-16",
-    "data_consegna": "",
+    "data_consegna": "2026-12-03 10:35",
     "corriere": "Poste Italiane",
     "tracking": "9C2307J701146",
     "corriere_2": "",
@@ -6605,8 +6605,8 @@
     "corriere_5": "",
     "tracking_5": "",
     "foto": [
-      "sped_490_1_1976064e.jpg",
-      "sped_490_2_7c29ee03.jpg"
+      "ffb185f234bf81990d194c48.enc",
+      "4918e8e9d010c841154276e7.enc"
     ],
     "tracking_cina": "",
     "fornitore": "",
@@ -6724,7 +6724,17 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-03 06:46",
+        "data": "2026-12-03 10:35",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-03 09:36",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-03 08:57",
         "luogo": "PALERMO (PA)",
         "stato": "La spedizione è in transito"
       }
