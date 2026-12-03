@@ -8697,9 +8697,9 @@
     ]
   },
   "CSC-2026-0527": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-22",
-    "data_consegna": "",
+    "data_consegna": "2026-12-03 15:24:02",
     "corriere": "DHL",
     "tracking": "CR439287464DE",
     "corriere_2": "",
@@ -8717,6 +8717,16 @@
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [
+      {
+        "data": "2026-12-03 18:27:00",
+        "luogo": "",
+        "stato": "Consegnato"
+      },
+      {
+        "data": "2026-12-03 17:02:00",
+        "luogo": "",
+        "stato": "Caricato sul mezzo di consegna"
+      },
       {
         "data": "2026-12-03 13:46:00",
         "luogo": "",
