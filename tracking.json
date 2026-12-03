@@ -8959,6 +8959,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 17:12:06",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-03 15:57:02",
+        "luogo": "Sestu (ca)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-03 00:00:14",
         "luogo": "Elmas (ca)",
         "stato": "In transito, la spedizione è in transito"
@@ -9021,8 +9031,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-02 17:00",
-        "luogo": "ELMAS (CA)",
+        "data": "2026-12-03 13:12",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-03 10:12",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-03 08:57",
+        "luogo": "SESTU (CA)",
         "stato": "La spedizione è in transito"
       }
     ]
