@@ -6322,6 +6322,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 08:09:22",
+        "luogo": "Fiumicino (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-03 02:41:00",
         "luogo": "Fara in sabina",
         "stato": "In transito nella rete di Poste Italiane"
