@@ -7709,6 +7709,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-02 15:52:00",
+        "luogo": "Castel san giovanni",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-12-02 15:32:00",
+        "luogo": "Castel san giovanni",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
         "data": "2026-12-01 11:24:10",
         "luogo": "",
         "stato": "Consegnato al corriere finale"
@@ -7781,18 +7791,18 @@
       {
         "data": "2026-11-19 11:10:01",
         "luogo": "",
-        "stato": "Informazioni elettroniche della merce ricevute"
+        "stato": "Dati della spedizione ricevuti"
       },
       {
         "data": "2026-11-19 11:10:01",
         "luogo": "",
-        "stato": "Dati della spedizione ricevuti"
+        "stato": "Informazioni elettroniche della merce ricevute"
       }
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-02 08:32",
-        "luogo": "CASTEL SAN GIOVANNI (PC)",
+        "data": "2026-12-03 02:11",
+        "luogo": "FARA IN SABINA (RI)",
         "stato": "La spedizione è in transito"
       }
     ]
