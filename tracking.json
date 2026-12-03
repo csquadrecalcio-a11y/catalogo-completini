@@ -10992,6 +10992,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-02 18:00:00",
+        "luogo": "AMS",
+        "stato": "Trasferito al corriere destinazione"
+      },
+      {
         "data": "2026-12-01 15:23:00",
         "luogo": "AMS",
         "stato": "Sdoganamento completato"
