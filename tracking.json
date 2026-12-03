@@ -12394,6 +12394,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 09:44:57",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
         "data": "2026-12-01 23:38:29",
         "luogo": "",
         "stato": "Dati della spedizione ricevuti"
