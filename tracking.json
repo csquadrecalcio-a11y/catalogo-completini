@@ -6897,6 +6897,41 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-02 19:12:31",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-02 19:12:00",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-02 14:26:15",
+        "luogo": "Pavia (pv)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-02 14:26:15",
+        "luogo": "Pavia (pv)",
+        "stato": "In transito"
+      },
+      {
+        "data": "2026-12-02 14:26:00",
+        "luogo": "",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-12-02 11:37:45",
+        "luogo": "Pavia (pv)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-02 10:47:00",
+        "luogo": "Peschiera borromeo",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-02 02:17:00",
         "luogo": "Burago di molgora",
         "stato": "In transito nella rete di Poste Italiane"
