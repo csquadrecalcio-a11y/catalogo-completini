@@ -6451,7 +6451,7 @@
     ]
   },
   "CSC-2026-0489": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-16",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -6589,8 +6589,13 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-02 17:02",
-        "luogo": "GRICIGNANO DI AVERSA (CE)",
+        "data": "2026-12-03 11:09",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-03 05:48",
+        "luogo": "NAPOLI (NA)",
         "stato": "La spedizione è in transito"
       }
     ]
