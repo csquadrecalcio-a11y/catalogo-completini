@@ -8539,9 +8539,9 @@
     ]
   },
   "CSC-2026-0524": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-22",
-    "data_consegna": "",
+    "data_consegna": "2026-12-03 16:00:17",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10192662",
     "corriere_2": "",
