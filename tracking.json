@@ -6472,6 +6472,21 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 02:41:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-12-03 02:41:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-02 16:52:14",
+        "luogo": "Lonate pozzolo (va)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-01 19:35:11",
         "luogo": "Lonate pozzolo (va)",
         "stato": "In transito, la spedizione è in transito"
@@ -6479,12 +6494,12 @@
       {
         "data": "2026-12-01 19:35:00",
         "luogo": "Ferno",
-        "stato": "In transito nella rete di Poste Italiane"
+        "stato": "Prima scansione Poste Italiane"
       },
       {
         "data": "2026-12-01 19:35:00",
         "luogo": "Ferno",
-        "stato": "Prima scansione Poste Italiane"
+        "stato": "In transito nella rete di Poste Italiane"
       },
       {
         "data": "2026-11-27 14:04:05",
@@ -6569,8 +6584,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-02 09:52",
-        "luogo": "LONATE POZZOLO (VA)",
+        "data": "2026-12-03 01:09",
+        "luogo": "FIUMICINO (RM)",
         "stato": "La spedizione è in transito"
       }
     ]
