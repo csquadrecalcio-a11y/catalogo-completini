@@ -6612,6 +6612,26 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 00:02:54",
+        "luogo": "Gricignano di aversa (ce)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-03 00:02:00",
+        "luogo": "Gricignano di aversa",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-12-02 09:56:16",
+        "luogo": "Napoli (na)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-02 07:55:00",
+        "luogo": "Maddaloni",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-01 18:30:16",
         "luogo": "Lonate pozzolo (va)",
         "stato": "In transito, la spedizione è in transito"
@@ -6619,12 +6639,12 @@
       {
         "data": "2026-12-01 18:30:00",
         "luogo": "Ferno",
-        "stato": "In transito nella rete di Poste Italiane"
+        "stato": "Prima scansione Poste Italiane"
       },
       {
         "data": "2026-12-01 18:30:00",
         "luogo": "Ferno",
-        "stato": "Prima scansione Poste Italiane"
+        "stato": "In transito nella rete di Poste Italiane"
       },
       {
         "data": "2026-11-27 14:04:05",
