@@ -9324,6 +9324,11 @@
     ],
     "eventi_corriere": [
       {
+        "data": "2026-12-02 18:32",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
         "data": "2026-12-02 14:47",
         "luogo": "",
         "stato": "La spedizione è in consegna"
