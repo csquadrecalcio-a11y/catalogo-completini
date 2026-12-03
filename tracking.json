@@ -9082,7 +9082,7 @@
     "eventi_corriere": []
   },
   "CSC-2026-0532": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-24",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -9102,9 +9102,24 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 01:32:49",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-02 21:47:08",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
         "data": "2026-12-02 08:50:37",
         "luogo": "Roma (rm)",
         "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-02 08:50:37",
+        "luogo": "Roma (rm)",
+        "stato": "In transito"
       },
       {
         "data": "2026-12-02 06:23:17",
