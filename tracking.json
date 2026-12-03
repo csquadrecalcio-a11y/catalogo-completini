@@ -8813,6 +8813,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 13:46:00",
+        "luogo": "",
+        "stato": "In preparazione per la consegna"
+      },
+      {
+        "data": "2026-12-03 07:54:00",
+        "luogo": "Italia",
+        "stato": "Arrivato in Italia"
+      },
+      {
         "data": "2026-12-02 10:26:00",
         "luogo": "DE",
         "stato": "Lavorato nel centro di smistamento per l'estero"
