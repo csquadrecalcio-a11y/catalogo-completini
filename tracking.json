@@ -8176,6 +8176,11 @@
     ],
     "eventi_corriere": [
       {
+        "data": "2026-12-03 16:54",
+        "luogo": "",
+        "stato": "Consegna non andata a buon fine per destinatario assente. qualora previsto, sarà effettuato un nuovo tentativo di consegna il giorno lavorativo successivo."
+      },
+      {
         "data": "2026-12-03 01:01",
         "luogo": "FIUMICINO (RM)",
         "stato": "La spedizione è in transito"
