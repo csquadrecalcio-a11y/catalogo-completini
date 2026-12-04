@@ -6662,9 +6662,9 @@
     ]
   },
   "CSC-2026-0491": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-16",
-    "data_consegna": "",
+    "data_consegna": "2026-12-04 20:49:09",
     "corriere": "Poste Italiane",
     "tracking": "9C2307J701167",
     "corriere_2": "",
@@ -6676,8 +6676,8 @@
     "corriere_5": "",
     "tracking_5": "",
     "foto": [
-      "sped_491_1_12a66adc.jpg",
-      "sped_491_2_98c3836b.jpg"
+      "f2bafe5f2ae3000b65461fd8.enc",
+      "e02fc5c4d654096d21ae5c7b.enc"
     ],
     "tracking_cina": "",
     "fornitore": "",
@@ -6829,6 +6829,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-04 18:21",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
       {
         "data": "2026-12-04 12:12",
         "luogo": "",
