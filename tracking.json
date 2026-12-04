@@ -7634,6 +7634,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 09:11:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-02 15:52:00",
         "luogo": "Castel san giovanni",
         "stato": "In transito nella rete di Poste Italiane"
@@ -7726,8 +7731,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-03 02:11",
-        "luogo": "FARA IN SABINA (RI)",
+        "data": "2026-12-04 00:19",
+        "luogo": "ROMA (RM)",
         "stato": "La spedizione è in transito"
       }
     ]
