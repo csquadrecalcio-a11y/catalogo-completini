@@ -12218,6 +12218,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-04 18:00:00",
+        "luogo": "",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
         "data": "2026-12-02 18:30:00",
         "luogo": "",
         "stato": "Volo programmato, previsto il 4"
