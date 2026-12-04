@@ -8278,9 +8278,9 @@
     ]
   },
   "CSC-2026-0518": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-22",
-    "data_consegna": "",
+    "data_consegna": "2026-12-04 15:09:50",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10192664",
     "corriere_2": "",
@@ -8297,6 +8297,16 @@
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [
+      {
+        "data": "2026-12-04 19:15:43",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-04 17:14:55",
+        "luogo": "Siracusa (sr)",
+        "stato": "In transito"
+      },
       {
         "data": "2026-12-04 11:41:05",
         "luogo": "Catania (ct)",
@@ -8360,8 +8370,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-04 04:41",
-        "luogo": "CATANIA (CT)",
+        "data": "2026-12-04 13:45",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-04 12:15",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-04 10:14",
+        "luogo": "SIRACUSA (SR)",
         "stato": "La spedizione è in transito"
       }
     ]
