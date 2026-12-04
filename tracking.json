@@ -6192,6 +6192,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 15:13:59",
+        "luogo": "Roma (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-03 13:52:00",
+        "luogo": "Fiumicino",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-03 08:09:22",
         "luogo": "Fiumicino (rm)",
         "stato": "In transito, la spedizione è in transito"
@@ -6203,13 +6213,13 @@
       },
       {
         "data": "2026-12-02 08:47:00",
-        "luogo": "Fara in sabina (ri)",
-        "stato": "In transito, la spedizione è in transito"
+        "luogo": "Fara in sabina",
+        "stato": "Prima scansione Poste Italiane"
       },
       {
         "data": "2026-12-02 08:47:00",
-        "luogo": "Fara in sabina",
-        "stato": "Prima scansione Poste Italiane"
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-11-27 14:04:05",
