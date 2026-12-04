@@ -10907,6 +10907,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-04 21:45:19",
+        "luogo": "",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
         "data": "2026-12-03 19:41:29",
         "luogo": "",
         "stato": "Il volo è decollato"
