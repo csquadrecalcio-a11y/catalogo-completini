@@ -8679,6 +8679,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-04 17:19:12",
+        "luogo": "Palermo (pa)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-03 20:55:37",
         "luogo": "Catania (ct)",
         "stato": "In transito, la spedizione è in transito"
@@ -8736,8 +8741,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-03 13:55",
-        "luogo": "CATANIA (CT)",
+        "data": "2026-12-04 10:19",
+        "luogo": "PALERMO (PA)",
         "stato": "La spedizione è in transito"
       }
     ]
