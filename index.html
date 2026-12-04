@@ -3210,6 +3210,15 @@ headerSearchInp.addEventListener("input", ()=>{
   searchInp.value = headerSearchInp.value;
   searchInp.dispatchEvent(new Event("input"));
 });
+/* Invio (o il tasto "Cerca" del telefono) porta dritti ai risultati: prima restavano sotto i filtri e
+   sembrava che la ricerca non facesse niente (4/12/26) */
+function vaiAiRisultati(e){
+  if (e.key !== "Enter" || !e.target.value.trim()) return;
+  e.preventDefault();
+  e.target.blur();
+  document.getElementById("priceChips").scrollIntoView({behavior:"smooth", block:"start"});
+}
+[headerSearchInp, searchInp].forEach(i=>{ i.setAttribute("enterkeyhint","search"); i.addEventListener("keydown", vaiAiRisultati); });
 
 /* -------- filtro prezzo + ordinamento -------- */
 let priceMin = 0, priceMax = Infinity, sortMode = "";
