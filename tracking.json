@@ -9065,6 +9065,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 08:54:52",
+        "luogo": "",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-12-02 15:54:24",
+        "luogo": "FCO",
+        "stato": "In transito to final service provider"
+      },
+      {
         "data": "2026-12-02 12:51:26",
         "luogo": "FCO",
         "stato": "Sdoganamento completato"
