@@ -7384,6 +7384,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-03 18:33:00",
+        "luogo": "Torino",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-02 21:57:00",
         "luogo": "Castel san giovanni",
         "stato": "In transito nella rete di Poste Italiane"
@@ -7476,7 +7481,7 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-03 04:31",
+        "data": "2026-12-04 01:45",
         "luogo": "TORINO (TO)",
         "stato": "La spedizione è in transito"
       }
