@@ -10447,9 +10447,24 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-04 06:30:00",
+        "luogo": "DE",
+        "stato": "In partenza verso l'Italia, poi affidato al corriere locale"
+      },
+      {
+        "data": "2026-12-04 06:26:00",
+        "luogo": "DE",
+        "stato": "Lavorato nel centro di smistamento per l'estero"
+      },
+      {
         "data": "2026-12-02 15:05:00",
         "luogo": "DE",
         "stato": "Lavorato nel centro di smistamento di partenza"
+      },
+      {
+        "data": "2026-12-02 15:05:00",
+        "luogo": "Ufficio Postale GERMANIA GERMANIA",
+        "stato": "Presa in carico, la spedizione è stata presa in carico da un nostro operatore presso l'Ufficio Postale"
       },
       {
         "data": "2026-12-01 00:20:25",
