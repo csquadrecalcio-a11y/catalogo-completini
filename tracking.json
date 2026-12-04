@@ -7956,9 +7956,9 @@
     ]
   },
   "CSC-2026-0515": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-22",
-    "data_consegna": "",
+    "data_consegna": "2026-12-04 15:09:26",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10192648",
     "corriere_2": "",
@@ -7975,6 +7975,11 @@
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [
+      {
+        "data": "2026-12-04 14:57:40",
+        "luogo": "Nola (na)",
+        "stato": "In transito, la spedizione è in transito"
+      },
       {
         "data": "2026-12-04 04:19:57",
         "luogo": "Napoli (na)",
@@ -8037,6 +8042,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-04 14:31",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-04 13:26",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-04 07:57",
         "luogo": "NOLA (NA)",
