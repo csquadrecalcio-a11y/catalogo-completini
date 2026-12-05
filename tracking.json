@@ -6970,9 +6970,9 @@
     ]
   },
   "CSC-2026-0498": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-20",
-    "data_consegna": "",
+    "data_consegna": "2026-12-05 16:38:42",
     "corriere": "Poste Italiane",
     "tracking": "9C2307J806816",
     "corriere_2": "",
@@ -7092,6 +7092,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-05 11:47",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-05 10:44",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-05 04:33",
         "luogo": "BERGAMO (BG)",
