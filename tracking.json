@@ -10834,7 +10834,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-05 10:02",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0563": {
     "stato": "spedito",
