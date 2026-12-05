@@ -10566,6 +10566,21 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-05 01:39:00",
+        "luogo": "Italia",
+        "stato": "Lavorato nel centro di smistamento"
+      },
+      {
+        "data": "2026-12-05 01:38:00",
+        "luogo": "Italia",
+        "stato": "Arrivato al centro di smistamento"
+      },
+      {
+        "data": "2026-12-05 01:38:00",
+        "luogo": "Castel san giovanni (pc)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-04 06:30:00",
         "luogo": "DE",
         "stato": "In partenza verso l'Italia, poi affidato al corriere locale"
@@ -10577,13 +10592,18 @@
       },
       {
         "data": "2026-12-02 15:05:00",
-        "luogo": "DE",
-        "stato": "Lavorato nel centro di smistamento di partenza"
+        "luogo": "Ufficio Postale GERMANIA GERMANIA",
+        "stato": "Presa in carico"
       },
       {
         "data": "2026-12-02 15:05:00",
         "luogo": "Ufficio Postale GERMANIA GERMANIA",
         "stato": "Presa in carico, la spedizione è stata presa in carico da un nostro operatore presso l'Ufficio Postale"
+      },
+      {
+        "data": "2026-12-02 15:05:00",
+        "luogo": "DE",
+        "stato": "Lavorato nel centro di smistamento di partenza"
       },
       {
         "data": "2026-12-01 00:20:25",
