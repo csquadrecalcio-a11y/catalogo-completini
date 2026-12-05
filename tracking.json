@@ -8669,7 +8669,7 @@
     ]
   },
   "CSC-2026-0525": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-22",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -8688,6 +8688,11 @@
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [
+      {
+        "data": "2026-12-05 12:37:53",
+        "luogo": "Palermo (pa)",
+        "stato": "In transito, la spedizione è in transito"
+      },
       {
         "data": "2026-12-04 17:19:12",
         "luogo": "Palermo (pa)",
@@ -8751,7 +8756,12 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-04 10:19",
+        "data": "2026-12-05 09:21",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-05 05:37",
         "luogo": "PALERMO (PA)",
         "stato": "La spedizione è in transito"
       }
