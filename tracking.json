@@ -7415,6 +7415,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-04 22:47:00",
+        "luogo": "Milano",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-04 04:31:00",
         "luogo": "Torino",
         "stato": "In transito nella rete di Poste Italiane"
@@ -7512,8 +7517,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-04 00:47",
-        "luogo": "MILANO (MI)",
+        "data": "2026-12-05 04:33",
+        "luogo": "BERGAMO (BG)",
         "stato": "La spedizione è in transito"
       }
     ]
