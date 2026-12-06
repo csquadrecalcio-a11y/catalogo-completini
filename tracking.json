@@ -12409,6 +12409,26 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-05 14:03:00",
+        "luogo": "AMS",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-12-05 12:36:00",
+        "luogo": "AMS",
+        "stato": "Sdoganamento in corso"
+      },
+      {
+        "data": "2026-12-05 07:51:00",
+        "luogo": "AMS",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
+        "data": "2026-12-05 03:53:00",
+        "luogo": "",
+        "stato": "Volo partito, 5"
+      },
+      {
         "data": "2026-12-03 18:00:00",
         "luogo": "",
         "stato": "Volo programmato, previsto il 5"
