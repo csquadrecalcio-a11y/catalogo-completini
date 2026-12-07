@@ -7810,9 +7810,9 @@
     ]
   },
   "CSC-2026-0521": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-22",
-    "data_consegna": "",
+    "data_consegna": "2026-12-07 12:18",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10192657",
     "corriere_2": "",
@@ -7830,9 +7830,24 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-07 19:18:31",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-07 16:31:16",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
         "data": "2026-12-04 21:46:12",
         "luogo": "Benevento (bn)",
         "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-04 21:46:12",
+        "luogo": "Benevento (bn)",
+        "stato": "In transito"
       },
       {
         "data": "2026-12-02 05:02:00",
