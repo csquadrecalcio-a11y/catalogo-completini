@@ -10751,6 +10751,26 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-06 14:56:16",
+        "luogo": "",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-12-05 13:56:53",
+        "luogo": "",
+        "stato": "In transito to final service provider"
+      },
+      {
+        "data": "2026-12-05 03:56:42",
+        "luogo": "",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-12-04 23:56:31",
+        "luogo": "",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
         "data": "2026-12-04 21:45:19",
         "luogo": "",
         "stato": "Arrivato all'aeroporto di destinazione"
