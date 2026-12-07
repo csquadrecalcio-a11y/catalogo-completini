@@ -10389,6 +10389,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-07 19:45:52",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-07 15:07:27",
+        "luogo": "Centro Operativo Postale",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-07 15:07:27",
         "luogo": "Centro Operativo Postale",
         "stato": "In transito, la spedizione è in transito"
@@ -10450,6 +10460,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-07 17:16",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-07 12:45",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-07 08:07",
         "luogo": "Centro Operativo Postale",
