@@ -11105,19 +11105,49 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-07 19:42:00",
+        "luogo": "",
+        "stato": "Consegnato"
+      },
+      {
+        "data": "2026-12-07 19:42:00",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-07 17:06:00",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-07 17:06:00",
+        "luogo": "",
+        "stato": "In preparazione per la consegna"
+      },
+      {
+        "data": "2026-12-07 17:06:00",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-07 14:29:00",
+        "luogo": "Maddaloni (ce)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-04 10:49:00",
         "luogo": "Italia",
         "stato": "Lavorato nel centro di smistamento"
       },
       {
         "data": "2026-12-04 10:48:00",
-        "luogo": "Bentivoglio (bo)",
-        "stato": "In transito, la spedizione è in transito"
+        "luogo": "Italia",
+        "stato": "Arrivato al centro di smistamento"
       },
       {
         "data": "2026-12-04 10:48:00",
-        "luogo": "Italia",
-        "stato": "Arrivato al centro di smistamento"
+        "luogo": "Bentivoglio (bo)",
+        "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-02 21:09:00",
@@ -11137,12 +11167,12 @@
       {
         "data": "2026-12-01 21:25:00",
         "luogo": "Ufficio Postale GERMANIA GERMANIA",
-        "stato": "Presa in carico, la spedizione è stata presa in carico da un nostro operatore presso l'Ufficio Postale"
+        "stato": "Presa in carico"
       },
       {
         "data": "2026-12-01 21:25:00",
         "luogo": "Ufficio Postale GERMANIA GERMANIA",
-        "stato": "Presa in carico"
+        "stato": "Presa in carico, la spedizione è stata presa in carico da un nostro operatore presso l'Ufficio Postale"
       },
       {
         "data": "2026-11-30 14:00:00",
