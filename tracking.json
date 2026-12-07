@@ -10133,14 +10133,34 @@
     "fornitore": "",
     "eventi_cina": [
       {
-        "data": "2026-12-07 17:01:00",
+        "data": "2026-12-07 21:32:00",
         "luogo": "",
-        "stato": "In preparazione per la consegna"
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-07 21:32:00",
+        "luogo": "",
+        "stato": "Consegnato"
       },
       {
         "data": "2026-12-07 17:01:00",
         "luogo": "",
         "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-07 17:01:00",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-07 17:01:00",
+        "luogo": "",
+        "stato": "In preparazione per la consegna"
+      },
+      {
+        "data": "2026-12-07 08:28:00",
+        "luogo": "Bari (ba)",
+        "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-07 08:28:00",
@@ -10151,11 +10171,6 @@
         "data": "2026-12-07 08:28:00",
         "luogo": "",
         "stato": "In preparazione per la consegna"
-      },
-      {
-        "data": "2026-12-07 08:28:00",
-        "luogo": "Bari (ba)",
-        "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-05 15:30:00",
@@ -10190,12 +10205,12 @@
       {
         "data": "2026-12-02 15:05:00",
         "luogo": "Ufficio Postale GERMANIA GERMANIA",
-        "stato": "Presa in carico"
+        "stato": "Presa in carico, la spedizione è stata presa in carico da un nostro operatore presso l'Ufficio Postale"
       },
       {
         "data": "2026-12-02 15:05:00",
         "luogo": "Ufficio Postale GERMANIA GERMANIA",
-        "stato": "Presa in carico, la spedizione è stata presa in carico da un nostro operatore presso l'Ufficio Postale"
+        "stato": "Presa in carico"
       },
       {
         "data": "2026-12-02 15:05:00",
