@@ -7887,6 +7887,16 @@
     ],
     "eventi_corriere": [
       {
+        "data": "2026-12-07 12:18",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-07 09:31",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
         "data": "2026-12-04 14:46",
         "luogo": "BENEVENTO (BN)",
         "stato": "La spedizione è in transito"
@@ -13951,6 +13961,26 @@
     "eventi_corriere": []
   },
   "CSC-2026-0619": {
+    "stato": "in_lavorazione",
+    "data_spedizione": "",
+    "data_consegna": "",
+    "corriere": "",
+    "tracking": "",
+    "corriere_2": "",
+    "tracking_2": "",
+    "corriere_3": "",
+    "tracking_3": "",
+    "corriere_4": "",
+    "tracking_4": "",
+    "corriere_5": "",
+    "tracking_5": "",
+    "foto": [],
+    "tracking_cina": "",
+    "fornitore": "",
+    "eventi_cina": [],
+    "eventi_corriere": []
+  },
+  "CSC-2026-0620": {
     "stato": "in_lavorazione",
     "data_spedizione": "",
     "data_consegna": "",
