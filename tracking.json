@@ -9587,6 +9587,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-07 11:43:32",
+        "luogo": "Rieti (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-07 04:46:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-05 17:55:00",
         "luogo": "Bentivoglio (bo)",
         "stato": "In transito, la spedizione è in transito"
@@ -9644,8 +9654,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-05 10:55",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-07 04:43",
+        "luogo": "RIETI (RI)",
         "stato": "La spedizione è in transito"
       }
     ]
