@@ -10726,6 +10726,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-08 02:53:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-05 18:54:00",
         "luogo": "Bentivoglio (bo)",
         "stato": "In transito, la spedizione è in transito"
@@ -10783,8 +10788,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-05 11:54",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-07 19:53",
+        "luogo": "FARA IN SABINA (RI)",
         "stato": "La spedizione è in transito"
       }
     ]
