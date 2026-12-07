@@ -9623,9 +9623,9 @@
     ]
   },
   "CSC-2026-0547": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-26",
-    "data_consegna": "",
+    "data_consegna": "2026-12-07 19:38:59",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10236178",
     "corriere_2": "",
