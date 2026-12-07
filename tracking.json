@@ -7167,7 +7167,13 @@
         "stato": "Ordine registrato, in attesa del pacco"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-07 07:45",
+        "luogo": "LANDRIANO (PV)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0501": {
     "stato": "spedito",
