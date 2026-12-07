@@ -9915,6 +9915,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-07 18:21:00",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-07 17:17:49",
+        "luogo": "Prato (po)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-06 15:02:00",
         "luogo": "Bentivoglio (bo)",
         "stato": "In transito, la spedizione è in transito"
@@ -9972,8 +9982,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-06 08:02",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-07 14:08",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-07 11:21",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-07 10:17",
+        "luogo": "PRATO (PO)",
         "stato": "La spedizione è in transito"
       }
     ]
