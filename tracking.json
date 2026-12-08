@@ -8634,6 +8634,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-08 15:37:20",
+        "luogo": "La spezia (sp)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-08 13:12:00",
+        "luogo": "Genova",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-08 02:28:11",
         "luogo": "Genova (ge)",
         "stato": "In transito, la spedizione è in transito"
@@ -8646,12 +8656,12 @@
       {
         "data": "2026-12-07 16:50:00",
         "luogo": "Ferno",
-        "stato": "In transito nella rete di Poste Italiane"
+        "stato": "Prima scansione Poste Italiane"
       },
       {
         "data": "2026-12-07 16:50:00",
         "luogo": "Ferno",
-        "stato": "Prima scansione Poste Italiane"
+        "stato": "In transito nella rete di Poste Italiane"
       },
       {
         "data": "2026-12-03 08:54:52",
@@ -8736,8 +8746,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-07 19:28",
-        "luogo": "GENOVA (GE)",
+        "data": "2026-12-08 08:37",
+        "luogo": "LA SPEZIA (SP)",
         "stato": "La spedizione è in transito"
       }
     ]
