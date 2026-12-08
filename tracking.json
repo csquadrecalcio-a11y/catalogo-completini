@@ -9292,9 +9292,9 @@
     ]
   },
   "CSC-2026-0542": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-24",
-    "data_consegna": "",
+    "data_consegna": "2026-12-08 19:08:21",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10218023",
     "corriere_2": "",
@@ -9311,6 +9311,21 @@
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [
+      {
+        "data": "2026-12-08 16:53:35",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-08 16:29:24",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-08 14:49:40",
+        "luogo": "Roma (rm)",
+        "stato": "In transito"
+      },
       {
         "data": "2026-12-08 14:49:40",
         "luogo": "Roma (rm)",
@@ -9384,7 +9399,17 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-02 02:45",
+        "data": "2026-12-08 09:53",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-08 09:29",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-08 07:49",
         "luogo": "ROMA (RM)",
         "stato": "La spedizione è in transito"
       }
