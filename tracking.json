@@ -7087,6 +7087,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-07 14:45:00",
+        "luogo": "Landriano",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-12-07 14:45:00",
+        "luogo": "Landriano",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
         "data": "2026-12-01 11:24:10",
         "luogo": "",
         "stato": "Consegnato al corriere finale"
@@ -7154,7 +7164,7 @@
       {
         "data": "2026-11-19 11:10:40",
         "luogo": "",
-        "stato": "Informazioni elettroniche della merce ricevute"
+        "stato": "Ordine registrato, in attesa del pacco"
       },
       {
         "data": "2026-11-19 11:10:40",
@@ -7164,7 +7174,7 @@
       {
         "data": "2026-11-19 11:10:40",
         "luogo": "",
-        "stato": "Ordine registrato, in attesa del pacco"
+        "stato": "Informazioni elettroniche della merce ricevute"
       }
     ],
     "eventi_corriere": [
