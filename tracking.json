@@ -10743,7 +10743,7 @@
     ]
   },
   "CSC-2026-0556": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-25",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -10830,8 +10830,13 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-08 05:05",
-        "luogo": "TORINO (TO)",
+        "data": "2026-12-09 10:20",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-09 08:55",
+        "luogo": "SUSA (TO)",
         "stato": "La spedizione è in transito"
       }
     ]
