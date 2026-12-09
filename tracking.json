@@ -8628,7 +8628,7 @@
     ]
   },
   "CSC-2026-0531": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-23",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -8765,6 +8765,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-09 12:59",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-08 08:37",
         "luogo": "LA SPEZIA (SP)",
