@@ -11886,7 +11886,7 @@
     ]
   },
   "CSC-2026-0567": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-27",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -11905,6 +11905,16 @@
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [
+      {
+        "data": "2026-12-09 19:57:10",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-09 16:10:54",
+        "luogo": "Ravenna (ra)",
+        "stato": "In transito"
+      },
       {
         "data": "2026-12-08 01:40:45",
         "luogo": "Bologna (bo)",
@@ -11967,6 +11977,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-09 12:57",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-09 09:10",
         "luogo": "RAVENNA (RA)",
