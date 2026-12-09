@@ -10006,7 +10006,7 @@
     ]
   },
   "CSC-2026-0550": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-25",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -10097,6 +10097,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-09 13:11",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-09 07:41",
         "luogo": "PALERMO (PA)",
