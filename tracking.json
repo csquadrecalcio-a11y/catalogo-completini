@@ -9610,9 +9610,9 @@
     ]
   },
   "CSC-2026-0545": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-25",
-    "data_consegna": "",
+    "data_consegna": "2026-12-09 18:46:12",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10226863",
     "corriere_2": "",
@@ -9701,6 +9701,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-09 14:11",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
       {
         "data": "2026-12-09 10:34",
         "luogo": "",
