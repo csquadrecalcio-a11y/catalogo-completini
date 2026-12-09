@@ -13113,6 +13113,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-09 20:12:00",
+        "luogo": "Bentivoglio (bo)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-07 22:54:06",
         "luogo": "AMS",
         "stato": "Trasferito al corriere destinazione"
