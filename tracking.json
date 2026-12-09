@@ -10036,6 +10036,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-09 20:11:12",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-09 14:41:35",
+        "luogo": "Palermo (pa)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-09 14:41:35",
         "luogo": "Palermo (pa)",
         "stato": "In transito, la spedizione è in transito"
