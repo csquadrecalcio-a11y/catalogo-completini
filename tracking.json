@@ -11263,9 +11263,9 @@
     ]
   },
   "CSC-2026-0561": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-26",
-    "data_consegna": "",
+    "data_consegna": "2026-12-09 14:35:16",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10236188",
     "corriere_2": "",
@@ -11364,6 +11364,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-09 10:36",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-09 10:28",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-08 10:55",
         "luogo": "FIRENZE (FI)",
