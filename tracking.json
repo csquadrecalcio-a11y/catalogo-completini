@@ -13509,6 +13509,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-09 23:08:18",
+        "luogo": "Bologna (bo)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-07 22:54:06",
         "luogo": "AMS",
         "stato": "Trasferito al corriere destinazione"
@@ -13561,8 +13566,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-09 11:34",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-09 16:08",
+        "luogo": "BOLOGNA (BO)",
         "stato": "La spedizione è in transito"
       }
     ]
