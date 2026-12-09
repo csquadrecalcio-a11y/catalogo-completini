@@ -7087,6 +7087,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-08 12:43:00",
+        "luogo": "Bologna",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
         "data": "2026-12-07 14:45:00",
         "luogo": "Landriano",
         "stato": "In transito nella rete di Poste Italiane"
