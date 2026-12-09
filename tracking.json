@@ -11931,9 +11931,9 @@
     ]
   },
   "CSC-2026-0567": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-27",
-    "data_consegna": "",
+    "data_consegna": "2026-12-09 18:46:37",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10245634",
     "corriere_2": "",
@@ -12022,6 +12022,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-09 17:15",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
       {
         "data": "2026-12-09 12:57",
         "luogo": "",
