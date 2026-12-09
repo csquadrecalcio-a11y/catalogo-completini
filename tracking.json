@@ -8633,9 +8633,9 @@
     ]
   },
   "CSC-2026-0531": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-23",
-    "data_consegna": "",
+    "data_consegna": "2026-12-09 18:45:54",
     "corriere": "Poste Italiane",
     "tracking": "9C2307J941495",
     "corriere_2": "",
@@ -8770,6 +8770,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-09 15:53",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
       {
         "data": "2026-12-09 12:59",
         "luogo": "",
