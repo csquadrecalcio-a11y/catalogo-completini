@@ -9268,9 +9268,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0538": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-25",
-    "data_consegna": "",
+    "data_consegna": "2026-12-09 14:15:22",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10218022",
     "corriere_2": "",
@@ -9345,8 +9345,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-06 19:35",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-09 13:23",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-09 10:33",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-09 09:09",
+        "luogo": "FOGGIA (FG)",
         "stato": "La spedizione è in transito"
       }
     ]
