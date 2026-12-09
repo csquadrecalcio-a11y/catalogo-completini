@@ -7066,7 +7066,7 @@
     ]
   },
   "CSC-2026-0500": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-21",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -7184,7 +7184,12 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-09 04:46",
+        "data": "2026-12-09 13:17",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-09 11:10",
         "luogo": "FORLI' (FC)",
         "stato": "La spedizione è in transito"
       }
