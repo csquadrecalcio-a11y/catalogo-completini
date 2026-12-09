@@ -8892,9 +8892,9 @@
     ]
   },
   "CSC-2026-0533": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-25",
-    "data_consegna": "",
+    "data_consegna": "2026-12-09 14:15:08",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10218018",
     "corriere_2": "",
@@ -8983,6 +8983,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-09 11:02",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-09 09:54",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-09 04:57",
         "luogo": "PAVIA (PV)",
