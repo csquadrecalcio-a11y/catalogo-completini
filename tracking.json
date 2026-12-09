@@ -12138,6 +12138,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-09 19:30:00",
+        "luogo": "DE",
+        "stato": "Lavorato nel centro di smistamento di partenza"
+      },
+      {
+        "data": "2026-12-08 23:00:00",
+        "luogo": "AMS",
+        "stato": "Trasferito al corriere destinazione"
+      },
+      {
         "data": "2026-12-07 21:53:00",
         "luogo": "AMS",
         "stato": "Sdoganamento completato"
