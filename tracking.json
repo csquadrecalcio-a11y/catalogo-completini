@@ -11975,6 +11975,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-09 20:05:27",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-09 13:45:48",
+        "luogo": "Assemini (ca)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-09 13:45:48",
         "luogo": "Assemini (ca)",
         "stato": "In transito, la spedizione è in transito"
