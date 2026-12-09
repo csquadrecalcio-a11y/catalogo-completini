@@ -9506,6 +9506,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-09 20:16:04",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-09 13:13:15",
+        "luogo": "Siena (si)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-09 13:13:15",
         "luogo": "Siena (si)",
         "stato": "In transito, la spedizione è in transito"
