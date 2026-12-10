@@ -12783,6 +12783,16 @@
     ],
     "eventi_corriere": [
       {
+        "data": "2026-12-10 14:09",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-10 12:21",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
         "data": "2026-12-10 01:26",
         "luogo": "GENOVA (GE)",
         "stato": "La spedizione è in transito"
