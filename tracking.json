@@ -12903,6 +12903,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-10 08:26:12",
+        "luogo": "Genova (ge)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-09 18:07:00",
         "luogo": "Bentivoglio (bo)",
         "stato": "In transito, la spedizione è in transito"
@@ -12960,8 +12965,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-09 11:07",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-10 01:26",
+        "luogo": "GENOVA (GE)",
         "stato": "La spedizione è in transito"
       }
     ]
