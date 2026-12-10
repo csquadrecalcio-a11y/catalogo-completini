@@ -2722,7 +2722,9 @@ function profiloBase(item){
     // "bambino" nel nome → la taglia ragazzino si puo scegliere qui dentro.
     // Con "solo bambino"/"kids only" resta l'unica versione disponibile.
     const conKid = /bambin|\bkids?\b|ragazz/.test(hay);
-    const soloKid = /solo\s+(bambin|kids?)|\bkids?\s+only\b/.test(hay);
+    // Tute che il fornitore ha solo da bambino (10/12/26): vale il nome esatto del file
+    const soloKid = /solo\s+(bambin|kids?)|\bkids?\s+only\b/.test(hay)
+      || /cappuccio\s+(marsiglia\s+blue|arsenal\s+white)\b/i.test(item.name || "");
     if (soloKid) v = [OPT_TUTA_KID];
     else if (conKid) v = [...v, OPT_TUTA_KID];
     return { versions:v, pers:false, kind:"tuta" };
