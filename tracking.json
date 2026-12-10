@@ -12998,9 +12998,24 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-10 17:32:08",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-10 17:04:43",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
         "data": "2026-12-10 08:28:46",
         "luogo": "Fiumicino (rm)",
         "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-10 08:28:46",
+        "luogo": "Fiumicino (rm)",
+        "stato": "In transito"
       },
       {
         "data": "2026-12-09 20:12:00",
@@ -13059,6 +13074,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-10 10:32",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-10 10:04",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-10 01:28",
         "luogo": "FIUMICINO (RM)",
