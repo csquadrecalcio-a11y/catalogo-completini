@@ -8861,9 +8861,9 @@
     ]
   },
   "CSC-2026-0535": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-22",
-    "data_consegna": "",
+    "data_consegna": "2026-12-10 11:56",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10197177",
     "corriere_2": "",
@@ -8947,6 +8947,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-10 11:56",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-10 09:47",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-08 06:34",
         "luogo": "PIACENZA (PC)",
