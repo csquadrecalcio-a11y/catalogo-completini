@@ -11849,6 +11849,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-10 17:18:04",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
         "data": "2026-12-09 20:05:27",
         "luogo": "",
         "stato": "In consegna, la spedizione è in consegna"
@@ -11926,7 +11931,7 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-09 13:05",
+        "data": "2026-12-10 10:18",
         "luogo": "",
         "stato": "La spedizione è in consegna"
       },
