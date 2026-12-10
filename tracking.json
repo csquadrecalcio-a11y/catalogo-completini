@@ -13159,6 +13159,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-10 08:28:46",
+        "luogo": "Fiumicino (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-09 20:12:00",
         "luogo": "Bentivoglio (bo)",
         "stato": "In transito, la spedizione è in transito"
@@ -13216,8 +13221,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-09 13:12",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-10 01:28",
+        "luogo": "FIUMICINO (RM)",
         "stato": "La spedizione è in transito"
       }
     ]
