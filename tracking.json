@@ -12392,9 +12392,9 @@
     ]
   },
   "CSC-2026-0580": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-01",
-    "data_consegna": "",
+    "data_consegna": "2026-12-11 13:56:36",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10263920",
     "corriere_2": "",
@@ -12468,6 +12468,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-11 10:51",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-11 09:07",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-11 04:57",
         "luogo": "BENEVENTO (BN)",
