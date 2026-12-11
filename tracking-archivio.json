@@ -33699,5 +33699,177 @@
         "stato": "La spedizione è in transito"
       }
     ]
+  },
+  "CSC-2026-0448": {
+    "stato": "consegnato",
+    "data_spedizione": "2026-10-27",
+    "data_consegna": "2026-11-10 18:43:55",
+    "corriere": "Poste Italiane",
+    "tracking": "9C2307J133484",
+    "corriere_2": "Poste Italiane",
+    "tracking_2": "9C2307J133475",
+    "corriere_3": "",
+    "tracking_3": "",
+    "corriere_4": "",
+    "tracking_4": "",
+    "corriere_5": "",
+    "tracking_5": "",
+    "foto": [
+      "53e9567c06726f7befcbb4f5.enc",
+      "5fabc37f6ce68dc7dfed5c6b.enc",
+      "2446d6f6aed8777ad148b01c.enc",
+      "aa480e71726789d2774bfc54.enc"
+    ],
+    "tracking_cina": "",
+    "fornitore": "",
+    "eventi_cina": [
+      {
+        "data": "2026-11-10 20:48:26",
+        "luogo": "La spezia (sp)",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-11-10 20:48:00",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-11-10 17:52:28",
+        "luogo": "La spezia (sp)",
+        "stato": "In transito"
+      },
+      {
+        "data": "2026-11-10 17:52:00",
+        "luogo": "",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 07:00:50",
+        "luogo": "Genova (ge)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-10 07:00:00",
+        "luogo": "Genova",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-06 11:13:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-05 22:01:00",
+        "luogo": "Fara in sabina",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
+        "data": "2026-11-05 22:01:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-05 22:01:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-05 18:00:41",
+        "luogo": "",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-11-04 00:53:40",
+        "luogo": "FCO",
+        "stato": "In transito to final service provider"
+      },
+      {
+        "data": "2026-11-03 16:53:27",
+        "luogo": "FCO",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-11-03 15:53:10",
+        "luogo": "FCO",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
+        "data": "2026-11-02 18:47:55",
+        "luogo": "FCO",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
+        "data": "2026-11-01 14:47:40",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
+        "data": "2026-11-01 03:16:27",
+        "luogo": "",
+        "stato": "Arrivo in Italia previsto: 2 novembre"
+      },
+      {
+        "data": "2026-11-01 03:15:49",
+        "luogo": "",
+        "stato": "Partenza del volo prevista il 1 novembre"
+      },
+      {
+        "data": "2026-10-28 20:13:02",
+        "luogo": "",
+        "stato": "Merce consegnata alla compagnia aerea"
+      },
+      {
+        "data": "2026-10-28 19:13:38",
+        "luogo": "",
+        "stato": "Sdoganamento all'export completato"
+      },
+      {
+        "data": "2026-10-28 19:13:02",
+        "luogo": "",
+        "stato": "Pacco imballato e consegnato all'aeroporto"
+      },
+      {
+        "data": "2026-10-28 11:13:02",
+        "luogo": "",
+        "stato": "Pacco in uscita dal centro operativo"
+      },
+      {
+        "data": "2026-10-28 01:57:13",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-10-27 18:30:37",
+        "luogo": "",
+        "stato": "Ordine registrato, in attesa del pacco"
+      },
+      {
+        "data": "2026-10-27 18:30:36",
+        "luogo": "",
+        "stato": "Informazioni elettroniche della merce ricevute"
+      },
+      {
+        "data": "2026-10-27 18:30:36",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
+    "eventi_corriere": [
+      {
+        "data": "2026-11-10 17:22",
+        "luogo": "dalla sede operativa di LA SPEZIA (SP)",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-11-10 13:48",
+        "luogo": "LA SPEZIA (SP)",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-11-10 10:52",
+        "luogo": "LA SPEZIA (SP)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   }
 }
