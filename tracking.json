@@ -5033,9 +5033,9 @@
     ]
   },
   "CSC-2026-0487": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-16",
-    "data_consegna": "",
+    "data_consegna": "2026-12-10 17:40",
     "corriere": "Poste Italiane",
     "tracking": "9C2307J646069",
     "corriere_2": "",
@@ -5047,8 +5047,8 @@
     "corriere_5": "",
     "tracking_5": "",
     "foto": [
-      "sped_487_1_3b22b8c6.jpg",
-      "sped_487_2_705fab24.jpg"
+      "8516a69b6771c78b431df6ee.enc",
+      "abc9338c8e7b65832df772b0.enc"
     ],
     "tracking_cina": "",
     "fornitore": "",
@@ -5166,7 +5166,12 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-03 08:13",
+        "data": "2026-12-10 17:40",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-10 17:39",
         "luogo": "ROMA (RM)",
         "stato": "La spedizione è in transito"
       }
