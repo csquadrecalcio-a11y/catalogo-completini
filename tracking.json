@@ -11053,9 +11053,9 @@
     ]
   },
   "CSC-2026-0562": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-27",
-    "data_consegna": "",
+    "data_consegna": "2026-12-12 08:35:00",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10236192",
     "corriere_2": "",
@@ -11130,6 +11130,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-11 13:37",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-11 13:05",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-11 01:23",
         "luogo": "PESCHIERA BORROMEO (MI)",
