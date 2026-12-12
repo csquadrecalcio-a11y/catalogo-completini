@@ -7952,9 +7952,9 @@
     ]
   },
   "CSC-2026-0537": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-28",
-    "data_consegna": "",
+    "data_consegna": "2026-12-12 20:03:32",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10197183",
     "corriere_2": "",
@@ -8019,6 +8019,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-12 13:54",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-12 10:31",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-12 06:36",
         "luogo": "BERGAMO (BG)",
