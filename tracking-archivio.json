@@ -33871,5 +33871,851 @@
         "stato": "La spedizione è in transito"
       }
     ]
+  },
+  "CSC-2026-0450": {
+    "stato": "consegnato",
+    "data_spedizione": "2026-10-28",
+    "data_consegna": "2026-11-11 19:08:29",
+    "corriere": "Poste Italiane",
+    "tracking": "9C2307J133515",
+    "corriere_2": "",
+    "tracking_2": "",
+    "corriere_3": "",
+    "tracking_3": "",
+    "corriere_4": "",
+    "tracking_4": "",
+    "corriere_5": "",
+    "tracking_5": "",
+    "foto": [
+      "5188f47c7de0ce4a62c57478.enc",
+      "97b0cd118b125326b11dad14.enc"
+    ],
+    "tracking_cina": "",
+    "fornitore": "",
+    "eventi_cina": [
+      {
+        "data": "2026-11-11 09:26:00",
+        "luogo": "Roma (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-11 05:09:31",
+        "luogo": "Roma (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-10 12:50:00",
+        "luogo": "Fara in sabina",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 09:56:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 09:56:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-10 03:10:00",
+        "luogo": "FCO",
+        "stato": "Consegnato al corriere locale"
+      },
+      {
+        "data": "2026-11-06 10:38:11",
+        "luogo": "",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-11-05 16:38:00",
+        "luogo": "FCO",
+        "stato": "In transito to final service provider"
+      },
+      {
+        "data": "2026-11-05 15:05:52",
+        "luogo": "FCO",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-11-05 12:05:23",
+        "luogo": "FCO",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
+        "data": "2026-11-04 23:26:24",
+        "luogo": "FCO",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
+        "data": "2026-11-03 14:56:28",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
+        "data": "2026-11-02 14:49:11",
+        "luogo": "",
+        "stato": "Arrivo in Italia previsto: 4 novembre"
+      },
+      {
+        "data": "2026-11-02 14:48:44",
+        "luogo": "",
+        "stato": "Partenza del volo prevista il 3 novembre"
+      },
+      {
+        "data": "2026-10-30 19:48:42",
+        "luogo": "",
+        "stato": "Merce consegnata alla compagnia aerea"
+      },
+      {
+        "data": "2026-10-30 18:49:18",
+        "luogo": "",
+        "stato": "Sdoganamento all'export completato"
+      },
+      {
+        "data": "2026-10-30 18:48:42",
+        "luogo": "",
+        "stato": "Pacco imballato e consegnato all'aeroporto"
+      },
+      {
+        "data": "2026-10-30 10:48:42",
+        "luogo": "",
+        "stato": "Pacco in uscita dal centro operativo"
+      },
+      {
+        "data": "2026-10-30 04:28:28",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-10-27 18:32:05",
+        "luogo": "",
+        "stato": "Ordine registrato, in attesa del pacco"
+      },
+      {
+        "data": "2026-10-27 18:32:04",
+        "luogo": "",
+        "stato": "Informazioni elettroniche della merce ricevute"
+      },
+      {
+        "data": "2026-10-27 18:32:04",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
+    "eventi_corriere": [
+      {
+        "data": "2026-11-11 16:49",
+        "luogo": "dalla sede operativa di ROMA (RM)",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-11-11 15:10",
+        "luogo": "ROMA (RM)",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-11-11 02:26",
+        "luogo": "ROMA (RM)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
+  },
+  "CSC-2026-0454": {
+    "stato": "consegnato",
+    "data_spedizione": "2026-10-29",
+    "data_consegna": "2026-11-11 19:08:38",
+    "corriere": "Poste Italiane",
+    "tracking": "9C2307J200083",
+    "corriere_2": "",
+    "tracking_2": "",
+    "corriere_3": "",
+    "tracking_3": "",
+    "corriere_4": "",
+    "tracking_4": "",
+    "corriere_5": "",
+    "tracking_5": "",
+    "foto": [
+      "40473ae815a2b4954f5c0410.enc",
+      "f8ee35726f9b51964c9f1ee8.enc"
+    ],
+    "tracking_cina": "",
+    "fornitore": "",
+    "eventi_cina": [
+      {
+        "data": "2026-11-11 10:44:46",
+        "luogo": "Roma (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-11 05:09:31",
+        "luogo": "Roma (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-10 20:31:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 09:21:00",
+        "luogo": "Fara in sabina",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 09:21:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-08 15:09:16",
+        "luogo": "FCO",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-11-07 22:08:50",
+        "luogo": "FCO",
+        "stato": "In transito to final service provider"
+      },
+      {
+        "data": "2026-11-07 16:08:31",
+        "luogo": "FCO",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-11-06 15:48:28",
+        "luogo": "",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
+        "data": "2026-11-05 16:25:20",
+        "luogo": "FCO",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
+        "data": "2026-11-04 14:54:19",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
+        "data": "2026-11-03 14:54:19",
+        "luogo": "",
+        "stato": "Arrivo in Italia previsto: 5 novembre"
+      },
+      {
+        "data": "2026-11-03 14:54:03",
+        "luogo": "",
+        "stato": "Partenza del volo prevista il 4 novembre"
+      },
+      {
+        "data": "2026-10-31 19:52:16",
+        "luogo": "",
+        "stato": "Merce consegnata alla compagnia aerea"
+      },
+      {
+        "data": "2026-10-31 18:52:52",
+        "luogo": "",
+        "stato": "Sdoganamento all'export completato"
+      },
+      {
+        "data": "2026-10-31 18:52:16",
+        "luogo": "",
+        "stato": "Pacco imballato e consegnato all'aeroporto"
+      },
+      {
+        "data": "2026-10-31 10:52:16",
+        "luogo": "",
+        "stato": "Pacco in uscita dal centro operativo"
+      },
+      {
+        "data": "2026-10-31 02:11:24",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-10-30 00:48:37",
+        "luogo": "",
+        "stato": "Ordine registrato, in attesa del pacco"
+      },
+      {
+        "data": "2026-10-30 00:48:36",
+        "luogo": "",
+        "stato": "Informazioni elettroniche della merce ricevute"
+      },
+      {
+        "data": "2026-10-30 00:48:36",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
+    "eventi_corriere": [
+      {
+        "data": "2026-11-11 13:50",
+        "luogo": "dalla sede operativa di MENTANA (RM)",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-11-11 12:28",
+        "luogo": "MENTANA (RM)",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-11-11 03:44",
+        "luogo": "ROMA (RM)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
+  },
+  "CSC-2026-0455": {
+    "stato": "consegnato",
+    "data_spedizione": "2026-10-28",
+    "data_consegna": "2026-11-11 12:53:51",
+    "corriere": "Poste Italiane",
+    "tracking": "9C2307J133543",
+    "corriere_2": "Poste Italiane",
+    "tracking_2": "9C2307J133541",
+    "corriere_3": "",
+    "tracking_3": "",
+    "corriere_4": "",
+    "tracking_4": "",
+    "corriere_5": "",
+    "tracking_5": "",
+    "foto": [
+      "fa6fb5af7e3412a0f18e90d3.enc",
+      "6bfdcf9eb080c108d90d12b7.enc",
+      "7f2374ae3fb456f666c2f887.enc"
+    ],
+    "tracking_cina": "",
+    "fornitore": "",
+    "eventi_cina": [
+      {
+        "data": "2026-11-11 08:58:12",
+        "luogo": "Roma (rm)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-10 12:42:00",
+        "luogo": "Fara in sabina",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 09:24:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 09:24:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-08 15:09:16",
+        "luogo": "FCO",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-11-07 22:08:50",
+        "luogo": "FCO",
+        "stato": "In transito to final service provider"
+      },
+      {
+        "data": "2026-11-07 16:08:31",
+        "luogo": "FCO",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-11-06 15:48:28",
+        "luogo": "",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
+        "data": "2026-11-05 16:25:20",
+        "luogo": "FCO",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
+        "data": "2026-11-04 14:54:19",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
+        "data": "2026-11-03 14:54:19",
+        "luogo": "",
+        "stato": "Arrivo in Italia previsto: 5 novembre"
+      },
+      {
+        "data": "2026-11-03 14:54:03",
+        "luogo": "",
+        "stato": "Partenza del volo prevista il 4 novembre"
+      },
+      {
+        "data": "2026-10-30 19:48:42",
+        "luogo": "",
+        "stato": "Merce consegnata alla compagnia aerea"
+      },
+      {
+        "data": "2026-10-30 18:49:18",
+        "luogo": "",
+        "stato": "Sdoganamento all'export completato"
+      },
+      {
+        "data": "2026-10-30 18:48:42",
+        "luogo": "",
+        "stato": "Pacco imballato e consegnato all'aeroporto"
+      },
+      {
+        "data": "2026-10-30 10:48:42",
+        "luogo": "",
+        "stato": "Pacco in uscita dal centro operativo"
+      },
+      {
+        "data": "2026-10-30 04:28:38",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-10-27 18:33:28",
+        "luogo": "",
+        "stato": "Ordine registrato, in attesa del pacco"
+      },
+      {
+        "data": "2026-10-27 18:33:27",
+        "luogo": "",
+        "stato": "Informazioni elettroniche della merce ricevute"
+      },
+      {
+        "data": "2026-10-27 18:33:27",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
+    "eventi_corriere": [
+      {
+        "data": "2026-11-11 11:06",
+        "luogo": "dalla sede operativa di ROMA (RM)",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-11-11 09:43",
+        "luogo": "ROMA (RM)",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-11-11 08:16",
+        "luogo": "ROMA (RM)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
+  },
+  "CSC-2026-0456": {
+    "stato": "consegnato",
+    "data_spedizione": "2026-11-01",
+    "data_consegna": "2026-11-11 12:57:48",
+    "corriere": "DHL",
+    "tracking": "CP043982734DE",
+    "corriere_2": "",
+    "tracking_2": "",
+    "corriere_3": "",
+    "tracking_3": "",
+    "corriere_4": "",
+    "tracking_4": "",
+    "corriere_5": "",
+    "tracking_5": "",
+    "foto": [
+      "cf4735842f048aab2c197dcd.enc",
+      "c6be5d9002f6e425dcd130be.enc",
+      "16a54217aeea7a9d6d38dddc.enc"
+    ],
+    "tracking_cina": "",
+    "fornitore": "",
+    "eventi_cina": [
+      {
+        "data": "2026-11-10 04:59:00",
+        "luogo": "",
+        "stato": "Lavorato nel centro di smistamento per l'estero"
+      },
+      {
+        "data": "2026-11-09 11:36:00",
+        "luogo": "",
+        "stato": "Lavorato nel centro di smistamento di partenza"
+      },
+      {
+        "data": "2026-11-06 22:38:48",
+        "luogo": "",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-11-06 19:55:26",
+        "luogo": "",
+        "stato": "In transito to final service provider"
+      },
+      {
+        "data": "2026-11-06 18:37:37",
+        "luogo": "",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-11-06 04:37:23",
+        "luogo": "",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
+        "data": "2026-11-05 23:01:24",
+        "luogo": "",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
+        "data": "2026-11-04 23:01:14",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
+        "data": "2026-11-04 17:15:21",
+        "luogo": "",
+        "stato": "Arrivo in Italia previsto: 5 novembre"
+      },
+      {
+        "data": "2026-11-04 17:15:12",
+        "luogo": "",
+        "stato": "Partenza del volo prevista il 4 novembre"
+      },
+      {
+        "data": "2026-11-01 06:37:30",
+        "luogo": "",
+        "stato": "Merce consegnata alla compagnia aerea"
+      },
+      {
+        "data": "2026-11-01 05:38:06",
+        "luogo": "",
+        "stato": "Sdoganamento all'export completato"
+      },
+      {
+        "data": "2026-11-01 05:37:30",
+        "luogo": "",
+        "stato": "Pacco imballato e consegnato all'aeroporto"
+      },
+      {
+        "data": "2026-10-31 21:37:30",
+        "luogo": "",
+        "stato": "Pacco in uscita dal centro operativo"
+      },
+      {
+        "data": "2026-10-31 14:15:00",
+        "luogo": "",
+        "stato": "Spedizione registrata dal mittente"
+      },
+      {
+        "data": "2026-10-31 01:56:02",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-10-30 00:50:58",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
+    "eventi_corriere": []
+  },
+  "CSC-2026-0446": {
+    "stato": "consegnato",
+    "data_spedizione": "2026-11-01",
+    "data_consegna": "2026-11-11 19:08:25",
+    "corriere": "Poste Italiane",
+    "tracking": "9C2307J200175",
+    "corriere_2": "",
+    "tracking_2": "",
+    "corriere_3": "",
+    "tracking_3": "",
+    "corriere_4": "",
+    "tracking_4": "",
+    "corriere_5": "",
+    "tracking_5": "",
+    "foto": [
+      "74d9691945586c1e565d3add.enc",
+      "ff0d5a10f42acb25d6496b3c.enc"
+    ],
+    "tracking_cina": "",
+    "fornitore": "",
+    "eventi_cina": [
+      {
+        "data": "2026-11-11 19:45:12",
+        "luogo": "Lucca (lu)",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-11-11 18:30:46",
+        "luogo": "Lucca (lu)",
+        "stato": "In transito"
+      },
+      {
+        "data": "2026-11-10 21:45:00",
+        "luogo": "Fara in sabina",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 21:45:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-10 21:45:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 08:08:28",
+        "luogo": "",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-11-09 20:06:49",
+        "luogo": "FCO",
+        "stato": "In transito to final service provider"
+      },
+      {
+        "data": "2026-11-09 06:06:31",
+        "luogo": "FCO",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-11-08 23:53:40",
+        "luogo": "FCO",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
+        "data": "2026-11-08 02:06:07",
+        "luogo": "FCO",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
+        "data": "2026-11-07 23:49:55",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
+        "data": "2026-11-05 16:24:05",
+        "luogo": "",
+        "stato": "Arrivo in Italia previsto: 8 novembre"
+      },
+      {
+        "data": "2026-11-05 16:23:36",
+        "luogo": "",
+        "stato": "Partenza del volo prevista il 7 novembre"
+      },
+      {
+        "data": "2026-11-02 19:45:28",
+        "luogo": "",
+        "stato": "Merce consegnata alla compagnia aerea"
+      },
+      {
+        "data": "2026-11-02 18:46:04",
+        "luogo": "",
+        "stato": "Sdoganamento all'export completato"
+      },
+      {
+        "data": "2026-11-02 18:45:28",
+        "luogo": "",
+        "stato": "Pacco imballato e consegnato all'aeroporto"
+      },
+      {
+        "data": "2026-11-02 10:45:28",
+        "luogo": "",
+        "stato": "Pacco in uscita dal centro operativo"
+      },
+      {
+        "data": "2026-11-01 01:54:15",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-10-30 00:54:05",
+        "luogo": "",
+        "stato": "Ordine registrato, in attesa del pacco"
+      },
+      {
+        "data": "2026-10-30 00:54:04",
+        "luogo": "",
+        "stato": "Informazioni elettroniche della merce ricevute"
+      },
+      {
+        "data": "2026-10-30 00:54:04",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
+    "eventi_corriere": [
+      {
+        "data": "2026-11-11 15:20",
+        "luogo": "dalla sede operativa di LUCCA (LU)",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-11-11 12:45",
+        "luogo": "LUCCA (LU)",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-11-11 11:30",
+        "luogo": "LUCCA (LU)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
+  },
+  "CSC-2026-0463": {
+    "stato": "consegnato",
+    "data_spedizione": "2026-11-01",
+    "data_consegna": "2026-11-11 19:08:50",
+    "corriere": "Poste Italiane",
+    "tracking": "9C2307J200193",
+    "corriere_2": "",
+    "tracking_2": "",
+    "corriere_3": "",
+    "tracking_3": "",
+    "corriere_4": "",
+    "tracking_4": "",
+    "corriere_5": "",
+    "tracking_5": "",
+    "foto": [
+      "81435b0dc5897f53dee503f1.enc",
+      "ec561677945cf70672aa48f2.enc"
+    ],
+    "tracking_cina": "",
+    "fornitore": "",
+    "eventi_cina": [
+      {
+        "data": "2026-11-11 11:25:21",
+        "luogo": "Foggia (fg)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-11 09:35:00",
+        "luogo": "Bari",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-11 07:56:01",
+        "luogo": "Modugno (ba)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-10 16:44:00",
+        "luogo": "Fara in sabina",
+        "stato": "Prima scansione Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 16:44:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-10 16:44:00",
+        "luogo": "Fara in sabina (ri)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-11-10 03:35:00",
+        "luogo": "Fara in sabina",
+        "stato": "In transito nella rete di Poste Italiane"
+      },
+      {
+        "data": "2026-11-08 15:09:16",
+        "luogo": "FCO",
+        "stato": "Consegnato al corriere finale"
+      },
+      {
+        "data": "2026-11-07 22:08:50",
+        "luogo": "FCO",
+        "stato": "In transito to final service provider"
+      },
+      {
+        "data": "2026-11-07 16:08:31",
+        "luogo": "FCO",
+        "stato": "Sdoganamento completato"
+      },
+      {
+        "data": "2026-11-06 15:48:28",
+        "luogo": "",
+        "stato": "Arrivato al deposito doganale"
+      },
+      {
+        "data": "2026-11-05 16:25:20",
+        "luogo": "FCO",
+        "stato": "Arrivato all'aeroporto di destinazione"
+      },
+      {
+        "data": "2026-11-04 14:54:19",
+        "luogo": "",
+        "stato": "Il volo è decollato"
+      },
+      {
+        "data": "2026-11-03 14:54:19",
+        "luogo": "",
+        "stato": "Arrivo in Italia previsto: 5 novembre"
+      },
+      {
+        "data": "2026-11-03 14:54:03",
+        "luogo": "",
+        "stato": "Partenza del volo prevista il 4 novembre"
+      },
+      {
+        "data": "2026-11-02 19:45:28",
+        "luogo": "",
+        "stato": "Merce consegnata alla compagnia aerea"
+      },
+      {
+        "data": "2026-11-02 18:46:04",
+        "luogo": "",
+        "stato": "Sdoganamento all'export completato"
+      },
+      {
+        "data": "2026-11-02 18:45:28",
+        "luogo": "",
+        "stato": "Pacco imballato e consegnato all'aeroporto"
+      },
+      {
+        "data": "2026-11-02 10:45:28",
+        "luogo": "",
+        "stato": "Pacco in uscita dal centro operativo"
+      },
+      {
+        "data": "2026-11-01 01:53:56",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-10-30 00:55:34",
+        "luogo": "",
+        "stato": "Ordine registrato, in attesa del pacco"
+      },
+      {
+        "data": "2026-10-30 00:55:33",
+        "luogo": "",
+        "stato": "Informazioni elettroniche della merce ricevute"
+      },
+      {
+        "data": "2026-10-30 00:55:33",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
+    "eventi_corriere": [
+      {
+        "data": "2026-11-11 15:23",
+        "luogo": "dalla sede operativa di MANFREDONIA (FG)",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-11-11 14:38",
+        "luogo": "MANFREDONIA (FG)",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-11-11 04:25",
+        "luogo": "FOGGIA (FG)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   }
 }
