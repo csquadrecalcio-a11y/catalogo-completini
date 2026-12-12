@@ -13664,7 +13664,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-12 07:36",
+        "luogo": "MODENA (MO)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0595": {
     "stato": "consegnato",
