@@ -12778,9 +12778,9 @@
     ]
   },
   "CSC-2026-0594": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-01",
-    "data_consegna": "",
+    "data_consegna": "2026-12-12 22:15:52",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10288949",
     "corriere_2": "",
@@ -12849,6 +12849,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-12 12:03",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-12 11:21",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-12 07:36",
         "luogo": "MODENA (MO)",
