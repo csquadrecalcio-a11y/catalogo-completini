@@ -11402,9 +11402,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0590": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-03",
-    "data_consegna": "",
+    "data_consegna": "2026-12-14 21:05:14",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10302093",
     "corriere_2": "",
@@ -11488,6 +11488,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-14 15:43",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
       {
         "data": "2026-12-14 12:30",
         "luogo": "",
