@@ -13460,14 +13460,24 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-12 04:10:00",
+        "luogo": "",
+        "stato": "Volo partito, arrivo in Europa previsto il 13"
+      },
+      {
+        "data": "2026-12-10 18:02:59",
+        "luogo": "",
+        "stato": "Volo prenotato, partenza prevista il 12"
+      },
+      {
         "data": "2026-12-10 17:30:50",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "In aeroporto, in attesa del volo"
       },
       {
         "data": "2026-12-10 17:00:43",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Partito per l'aeroporto"
       },
       {
         "data": "2026-12-10 10:08:42",
