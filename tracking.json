@@ -11087,34 +11087,44 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-11 22:38:10",
+        "luogo": "",
+        "stato": "Prima tratta arrivata, prossimo volo previsto il 16"
+      },
+      {
+        "data": "2026-12-10 14:20:02",
+        "luogo": "",
+        "stato": "Primo volo partito, arrivo previsto il 11"
+      },
+      {
         "data": "2026-12-09 14:25:38",
         "luogo": "",
-        "stato": "Volo , 10 Volo"
+        "stato": "Volo in ritardo, nuova partenza prevista il 10"
       },
       {
         "data": "2026-12-07 15:07:59",
         "luogo": "",
-        "stato": "Volo , 9 Volo"
+        "stato": "Volo in ritardo, nuova partenza prevista il 9"
       },
       {
         "data": "2026-12-06 19:16:42",
         "luogo": "",
-        "stato": "Volo , 7 Volo"
+        "stato": "Volo in ritardo, nuova partenza prevista il 7"
       },
       {
         "data": "2026-12-04 23:51:48",
         "luogo": "",
-        "stato": "Volo programmato, previsto il 6"
+        "stato": "Volo prenotato, partenza prevista il 6"
       },
       {
         "data": "2026-12-04 19:50:00",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "In aeroporto, in attesa del volo"
       },
       {
         "data": "2026-12-04 18:49:31",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Partito per l'aeroporto"
       },
       {
         "data": "2026-12-04 07:49:20",
