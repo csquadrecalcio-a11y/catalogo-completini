@@ -8524,7 +8524,7 @@
     ]
   },
   "CSC-2026-0557": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-25",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -8616,8 +8616,13 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-13 20:25",
-        "luogo": "NAPOLI (NA)",
+        "data": "2026-12-14 13:34",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-14 12:53",
+        "luogo": "AVERSA (CE)",
         "stato": "La spedizione è in transito"
       }
     ]
