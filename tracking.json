@@ -5952,58 +5952,58 @@
     "eventi_cina": [
       {
         "data": "2026-12-07 19:44:38",
-        "luogo": "Bentivoglio (bo)",
+        "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-06 23:51:21",
-        "luogo": "Bentivoglio (bo)",
+        "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-03 03:47:08",
-        "luogo": "Milano (mi)",
+        "luogo": "MILANO (MI)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-02 04:11:00",
-        "luogo": "Bentivoglio (bo)",
+        "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-11-29 07:55:22",
         "luogo": "AMS",
-        "stato": "Trasferito al corriere destinazione"
+        "stato": "Ripartito verso l'Italia"
       },
       {
         "data": "2026-11-25 20:01:25",
         "luogo": "AMS",
-        "stato": "Sdoganamento completato"
+        "stato": "Controlli doganali completati, in attesa di proseguire"
       },
       {
         "data": "2026-11-25 18:56:42",
         "luogo": "AMS",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
       },
       {
         "data": "2026-11-25 09:56:21",
         "luogo": "",
-        "stato": "Volo partito, 25"
+        "stato": "Volo partito, arrivo in Europa previsto il 25"
       },
       {
         "data": "2026-11-23 18:50:21",
         "luogo": "",
-        "stato": "Volo programmato, previsto il 25"
+        "stato": "Volo prenotato, partenza prevista il 25"
       },
       {
         "data": "2026-11-23 17:59:31",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "In aeroporto, in attesa del volo"
       },
       {
         "data": "2026-11-23 17:48:39",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Partito per l'aeroporto"
       },
       {
         "data": "2026-11-23 09:41:22",
