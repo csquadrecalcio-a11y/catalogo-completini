@@ -11602,54 +11602,59 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-11 11:42:45",
+        "luogo": "ROMA (RM)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-10 08:52:56",
-        "luogo": "Roma (rm)",
+        "luogo": "ROMA (RM)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-09 19:54:00",
-        "luogo": "Bentivoglio (bo)",
+        "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-07 22:54:06",
         "luogo": "AMS",
-        "stato": "Trasferito al corriere destinazione"
+        "stato": "Ripartito verso l'Italia"
       },
       {
         "data": "2026-12-05 21:10:31",
         "luogo": "AMS",
-        "stato": "Sdoganamento completato"
+        "stato": "Controlli doganali completati, in attesa di proseguire"
       },
       {
         "data": "2026-12-05 19:10:17",
         "luogo": "AMS",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
       },
       {
         "data": "2026-12-05 08:08:53",
         "luogo": "",
-        "stato": "Volo partito, 5"
+        "stato": "Volo partito, arrivo in Europa previsto il 5"
       },
       {
         "data": "2026-12-04 18:35:19",
         "luogo": "",
-        "stato": "Volo , 5 Volo"
+        "stato": "Volo in ritardo, nuova partenza prevista il 5"
       },
       {
         "data": "2026-12-02 18:30:00",
         "luogo": "",
-        "stato": "Volo programmato, previsto il 4"
+        "stato": "Volo prenotato, partenza prevista il 4"
       },
       {
         "data": "2026-12-02 17:30:00",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "In aeroporto, in attesa del volo"
       },
       {
         "data": "2026-12-02 17:06:45",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Partito per l'aeroporto"
       },
       {
         "data": "2026-12-02 07:33:36",
