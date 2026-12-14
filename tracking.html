@@ -684,6 +684,33 @@ function buildCard(cod, o){
     ? `<div class="consegna-banner"><div class="consegna-banner-icon">🚚</div><div><div class="consegna-banner-title">Il tuo pacco è in consegna oggi!</div><div class="consegna-banner-sub">Il corriere è in giro con il tuo ordine. Tieniti pronto.</div></div></div>`
     : "";
 
+  /* Dal 11/12/26 la logistica estera chiede il captcha e gli aggiornamenti del volo non arrivano
+     piu in automatico: invece di una pagina ferma si dice che al momento non si puo controllare e
+     si mostra dov'e il pacco, A STIMA (ultima tappa nota + giorni di viaggio). Sparisce quando il
+     pacco e in Italia: da li Poste risponde da sola. */
+  const avvisoViaggio = (()=>{
+    if(o.stato !== "spedito" || (o.eventi_corriere||[]).length || !o.data_spedizione) return "";
+    const cina = (o.eventi_cina||[]);
+    if(cina.some(e => /\([A-Z]{2}\)/.test(e.luogo||""))) return "";
+    const giorni = Math.floor((Date.now() - new Date(o.data_spedizione.slice(0,10))) / 864e5);
+    const perGiorni = giorni < 3 ? 0 : giorni < 7 ? 1 : giorni < 10 ? 2 : 3;
+    const testi = cina.map(e => ((e.stato||"") + " " + (e.luogo||"")).toLowerCase()).join(" | ");
+    const nota = /arrivato in europa|dogan|\bams\b|ripartito verso/.test(testi) ? 2 : /volo|tratta|aeroporto/.test(testi) ? 1 : null;
+    const qui = nota === null ? perGiorni : Math.max(nota, Math.min(perGiorni, nota + 1));
+    const tappe = [["📦","Partito"],["✈️","In volo"],["🛃","Dogana"],["🇮🇹","Verso l'Italia"]];
+    const barra = tappe.map((t,i) => `<div style="flex:1;text-align:center;opacity:${i<=qui?1:.35}">
+        <div style="font-size:20px">${t[0]}</div>
+        <div style="height:4px;margin:6px 2px;border-radius:2px;background:${i<=qui?"var(--volt)":"var(--muted)"}"></div>
+        <div style="font-size:10px;font-weight:${i===qui?800:600}">${t[1]}</div></div>`).join("");
+    const tardi = (giorni > 14 && /^5P73D/i.test(o.tracking||""))
+      ? `<div style="margin-top:8px">Sta impiegando più del solito: <a href="https://wa.me/447727750265">scrivici</a> e lo controlliamo.</div>` : "";
+    return `<div style="margin-top:14px;padding:14px 16px;border:1px solid var(--volt);border-radius:12px;font-size:13px;line-height:1.55;text-align:left">
+      <b>Il tracciamento della logistica estera è momentaneamente non disponibile</b><br>
+      Non vuol dire che il pacco sia fermo. Ecco dove dovrebbe essere:
+      <div style="display:flex;margin:12px 0 4px">${barra}</div>
+      <div style="font-size:11px;color:var(--muted);text-align:center">Posizione stimata in base ai giorni di viaggio</div>${tardi}</div>`;
+  })();
+
   /* Il pacco "parla" in prima persona: la frase cambia con la tappa del
      viaggio, così il cliente capisce a colpo d'occhio dov'è arrivato. */
   const paccoDice = (()=>{
@@ -786,6 +813,7 @@ function buildCard(cod, o){
         <div class="progress-pct">${pct}%</div>
       </div>
       ${paccoDice}
+      ${avvisoViaggio}
       ${(()=>{
         // Si conta dal PRIMO MOVIMENTO vero del pacco, non dalla data in cui
         // l'ordine è stato segnato spedito: il fornitore crea l'etichetta anche
@@ -810,6 +838,16 @@ function buildCard(cod, o){
         `<a href="${trackingUrl("DHL", c.tracking)}" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--volt);color:#fff;text-decoration:none;font-weight:800;font-size:14px;border-radius:12px;padding:12px 16px">`
         + `<span>🔎 Segui il pacco sul sito DHL</span><span style="font-family:monospace;font-size:12px;opacity:.9">${c.tracking}</span></a>`).join("")
         + `<div style="font-size:11px;opacity:.7;text-align:center">Si apre il sito di DHL con il tuo codice già inserito</div></div>`;
+    })()}
+    ${(()=>{
+      // Bottone Poste col codice gia inserito: il cliente vede da se se Poste l'ha preso in carico
+      if(o.stato === "annullato" || o.stato === "consegnato") return "";
+      const poste = colli.filter(c => !/dhl/i.test(c.corriere) && /^(5P73D|9C)/i.test(c.tracking||""));
+      if(!poste.length) return "";
+      return `<div style="margin:12px 0 4px;display:flex;flex-direction:column;gap:8px">` + poste.map(c =>
+        `<a href="${trackingUrl("Poste", c.tracking)}" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--volt);color:#fff;text-decoration:none;font-weight:800;font-size:14px;border-radius:12px;padding:12px 16px">`
+        + `<span>📮 Controlla su Poste Italiane</span><span style="font-family:monospace;font-size:12px;opacity:.9">${c.tracking}</span></a>`).join("")
+        + `<div style="font-size:11px;opacity:.7;text-align:center">Se Poste non trova ancora niente, il pacco non è ancora arrivato in Italia</div></div>`;
     })()}
     ${(()=>{
       const etaAll = estraiEta([...(o.eventi_cina||[]),...(o.eventi_corriere||[])]);
