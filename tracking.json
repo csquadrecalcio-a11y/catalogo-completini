@@ -13574,7 +13574,43 @@
     ],
     "tracking_cina": "",
     "fornitore": "",
-    "eventi_cina": [],
+    "eventi_cina": [
+      {
+        "data": "2026-12-14 11:15:47",
+        "luogo": "AMS",
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
+      },
+      {
+        "data": "2026-12-13 11:15:29",
+        "luogo": "",
+        "stato": "Volo partito, arrivo in Europa previsto il 14"
+      },
+      {
+        "data": "2026-12-11 23:09:28",
+        "luogo": "",
+        "stato": "Volo prenotato, partenza prevista il 13"
+      },
+      {
+        "data": "2026-12-11 18:30:23",
+        "luogo": "",
+        "stato": "In aeroporto, in attesa del volo"
+      },
+      {
+        "data": "2026-12-11 18:05:24",
+        "luogo": "",
+        "stato": "Partito per l'aeroporto"
+      },
+      {
+        "data": "2026-12-11 10:13:52",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-12-09 00:34:42",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
     "eventi_corriere": []
   },
   "CSC-2026-0620": {
