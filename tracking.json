@@ -13797,11 +13797,11 @@
     "eventi_corriere": []
   },
   "CSC-2026-0627": {
-    "stato": "in_lavorazione",
-    "data_spedizione": "",
+    "stato": "spedito",
+    "data_spedizione": "2026-12-14",
     "data_consegna": "",
-    "corriere": "",
-    "tracking": "",
+    "corriere": "Poste Italiane",
+    "tracking": "5P73D10394579",
     "corriere_2": "",
     "tracking_2": "",
     "corriere_3": "",
@@ -13810,7 +13810,9 @@
     "tracking_4": "",
     "corriere_5": "",
     "tracking_5": "",
-    "foto": [],
+    "foto": [
+      "1e15ea62fc7566d110e7be88.enc"
+    ],
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [],
