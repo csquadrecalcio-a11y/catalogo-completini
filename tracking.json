@@ -12494,44 +12494,49 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-11 21:46:00",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-09 23:43:15",
         "luogo": "AMS",
-        "stato": "Trasferito al corriere destinazione"
+        "stato": "Ripartito verso l'Italia"
       },
       {
         "data": "2026-12-05 14:03:00",
         "luogo": "AMS",
-        "stato": "Sdoganamento completato"
+        "stato": "Controlli doganali completati, in attesa di proseguire"
       },
       {
         "data": "2026-12-05 12:36:00",
         "luogo": "AMS",
-        "stato": "Sdoganamento in corso"
+        "stato": "Controlli doganali in corso"
       },
       {
         "data": "2026-12-05 07:51:00",
         "luogo": "AMS",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
       },
       {
         "data": "2026-12-05 03:53:00",
         "luogo": "",
-        "stato": "Volo partito, 5"
+        "stato": "Volo partito, arrivo in Europa previsto il 5"
       },
       {
         "data": "2026-12-03 18:00:00",
         "luogo": "",
-        "stato": "Volo programmato, previsto il 5"
+        "stato": "Volo prenotato, partenza prevista il 5"
       },
       {
         "data": "2026-12-03 17:30:00",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "In aeroporto, in attesa del volo"
       },
       {
         "data": "2026-12-03 17:20:15",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Partito per l'aeroporto"
       },
       {
         "data": "2026-12-03 08:45:31",
