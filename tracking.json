@@ -10341,9 +10341,9 @@
     ]
   },
   "CSC-2026-0577": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-29",
-    "data_consegna": "",
+    "data_consegna": "2026-12-14 14:17",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10256081",
     "corriere_2": "",
@@ -10422,6 +10422,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-14 14:17",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-14 12:21",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-14 05:46",
         "luogo": "FIUMICINO (RM)",
