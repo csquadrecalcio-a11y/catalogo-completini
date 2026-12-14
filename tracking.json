@@ -11647,9 +11647,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0593": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-01",
-    "data_consegna": "",
+    "data_consegna": "2026-12-14 11:36",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10288974",
     "corriere_2": "",
@@ -11734,8 +11734,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-11 04:42",
-        "luogo": "ROMA (RM)",
+        "data": "2026-12-14 11:36",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-14 09:40",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-14 08:25",
+        "luogo": "MENTANA (RM)",
         "stato": "La spedizione è in transito"
       }
     ]
