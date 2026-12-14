@@ -13598,14 +13598,34 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-12 18:26:45",
+        "luogo": "AMS",
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
+      },
+      {
+        "data": "2026-12-12 15:28:49",
+        "luogo": "AMS",
+        "stato": "Controlli doganali completati, in attesa di proseguire"
+      },
+      {
+        "data": "2026-12-12 08:26:23",
+        "luogo": "",
+        "stato": "Volo partito, arrivo in Europa previsto il 12"
+      },
+      {
+        "data": "2026-12-10 18:02:59",
+        "luogo": "",
+        "stato": "Volo prenotato, partenza prevista il 12"
+      },
+      {
         "data": "2026-12-10 17:30:50",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "In aeroporto, in attesa del volo"
       },
       {
         "data": "2026-12-10 17:00:43",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Partito per l'aeroporto"
       },
       {
         "data": "2026-12-09 10:28:48",
