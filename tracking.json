@@ -10005,9 +10005,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0572": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-28",
-    "data_consegna": "",
+    "data_consegna": "2026-12-14 13:13",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10256123",
     "corriere_2": "",
@@ -10087,6 +10087,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-14 13:13",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-14 11:52",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-12 04:57",
         "luogo": "PAVIA (PV)",
