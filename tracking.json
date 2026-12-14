@@ -12435,7 +12435,7 @@
     ]
   },
   "CSC-2026-0602": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-12-03",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -12512,8 +12512,13 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-11 17:10",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-14 13:56",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-14 11:05",
+        "luogo": "CATANIA (CT)",
         "stato": "La spedizione è in transito"
       }
     ]
