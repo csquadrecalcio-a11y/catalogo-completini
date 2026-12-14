@@ -8544,54 +8544,64 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-14 03:25:24",
+        "luogo": "NAPOLI (NA)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-12 21:57:45",
+        "luogo": "GRICIGNANO DI AVERSA (CE)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-08 08:38:35",
-        "luogo": "Napoli (na)",
+        "luogo": "NAPOLI (NA)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-05 18:29:00",
-        "luogo": "Bentivoglio (bo)",
+        "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-12-02 23:08:22",
         "luogo": "AMS",
-        "stato": "Trasferito al corriere destinazione"
+        "stato": "Ripartito verso l'Italia"
       },
       {
         "data": "2026-11-30 12:36:00",
         "luogo": "AMS",
-        "stato": "Sdoganamento completato"
+        "stato": "Controlli doganali completati, in attesa di proseguire"
       },
       {
         "data": "2026-11-28 13:43:00",
         "luogo": "AMS",
-        "stato": "Sdoganamento in corso"
+        "stato": "Controlli doganali in corso"
       },
       {
         "data": "2026-11-28 08:24:00",
         "luogo": "AMS",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
       },
       {
         "data": "2026-11-28 04:11:00",
         "luogo": "",
-        "stato": "Volo partito, 28"
+        "stato": "Volo partito, arrivo in Europa previsto il 28"
       },
       {
         "data": "2026-11-26 20:05:00",
         "luogo": "",
-        "stato": "Volo programmato, previsto il 28"
+        "stato": "Volo prenotato, partenza prevista il 28"
       },
       {
         "data": "2026-11-26 18:30:00",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "In aeroporto, in attesa del volo"
       },
       {
         "data": "2026-11-26 18:03:04",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Partito per l'aeroporto"
       },
       {
         "data": "2026-11-26 09:08:30",
