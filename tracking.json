@@ -4813,43 +4813,43 @@
     "eventi_cina": [
       {
         "data": "2026-11-28 09:35:00",
-        "luogo": "Bentivoglio (bo)",
+        "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
       },
       {
         "data": "2026-11-25 15:06:12",
         "luogo": "AMS",
-        "stato": "Trasferito al corriere destinazione"
+        "stato": "Ripartito verso l'Italia"
       },
       {
         "data": "2026-11-24 02:18:26",
         "luogo": "AMS",
-        "stato": "Sdoganamento completato"
+        "stato": "Controlli doganali completati, in attesa di proseguire"
       },
       {
         "data": "2026-11-23 23:01:22",
         "luogo": "AMS",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
       },
       {
         "data": "2026-11-23 09:01:06",
         "luogo": "",
-        "stato": "Volo partito, 23"
+        "stato": "Volo partito, arrivo in Europa previsto il 23"
       },
       {
         "data": "2026-11-22 23:05:01",
         "luogo": "",
-        "stato": "Volo programmato, previsto il 23"
+        "stato": "Volo prenotato, partenza prevista il 23"
       },
       {
         "data": "2026-11-22 23:02:10",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "In aeroporto, in attesa del volo"
       },
       {
         "data": "2026-11-22 22:59:45",
         "luogo": "",
-        "stato": "Aggiornamento dal corriere"
+        "stato": "Partito per l'aeroporto"
       },
       {
         "data": "2026-11-21 08:31:37",
