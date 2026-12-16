@@ -14060,7 +14060,38 @@
     ],
     "tracking_cina": "",
     "fornitore": "",
-    "eventi_cina": [],
+    "eventi_cina": [
+      {
+        "data": "2026-12-15 16:24:47",
+        "luogo": "",
+        "stato": "Volo in ritardo, nuova partenza prevista il 16"
+      },
+      {
+        "data": "2026-12-14 19:30:48",
+        "luogo": "",
+        "stato": "Volo prenotato, partenza prevista il 15"
+      },
+      {
+        "data": "2026-12-14 18:30:18",
+        "luogo": "",
+        "stato": "In aeroporto, in attesa del volo"
+      },
+      {
+        "data": "2026-12-14 18:01:43",
+        "luogo": "",
+        "stato": "Partito per l'aeroporto"
+      },
+      {
+        "data": "2026-12-12 08:13:32",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-12-12 00:32:24",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
     "eventi_corriere": []
   },
   "CSC-2026-0627": {
