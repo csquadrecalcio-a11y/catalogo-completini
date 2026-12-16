@@ -11353,9 +11353,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0589": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-04",
-    "data_consegna": "",
+    "data_consegna": "2026-12-16 13:04:14",
     "corriere": "DHL",
     "tracking": "CR439611450DE",
     "corriere_2": "",
