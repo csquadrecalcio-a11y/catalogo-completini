@@ -13123,6 +13123,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-14 23:28:58",
+        "luogo": "AMS",
+        "stato": "Ripartito verso l'Italia"
+      },
+      {
         "data": "2026-12-11 18:44:00",
         "luogo": "AMS",
         "stato": "Controlli doganali completati, in attesa di proseguire"
