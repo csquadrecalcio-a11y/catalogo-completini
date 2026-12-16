@@ -11180,9 +11180,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0587": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-03",
-    "data_consegna": "",
+    "data_consegna": "2026-12-16 09:29:27",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10302091",
     "corriere_2": "",
@@ -11251,6 +11251,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-15 13:35",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-15 11:36",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-15 01:46",
         "luogo": "ROMA (RM)",
