@@ -10904,9 +10904,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0584": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-29",
-    "data_consegna": "",
+    "data_consegna": "2026-12-16 09:29:22",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10263926",
     "corriere_2": "",
@@ -10975,6 +10975,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-15 11:53",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-15 11:44",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-14 14:46",
         "luogo": "MONDRAGONE (CE)",
