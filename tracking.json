@@ -14347,6 +14347,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-17 18:15:45",
+        "luogo": "AMS",
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
+      },
+      {
+        "data": "2026-12-16 18:14:46",
+        "luogo": "",
+        "stato": "Volo partito, arrivo in Europa previsto il 17"
+      },
+      {
         "data": "2026-12-15 16:24:47",
         "luogo": "",
         "stato": "Volo in ritardo, nuova partenza prevista il 16"
