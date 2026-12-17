@@ -13611,6 +13611,21 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-16 21:55:20",
+        "luogo": "AMS",
+        "stato": "Ripartito verso l'Italia"
+      },
+      {
+        "data": "2026-12-16 14:54:45",
+        "luogo": "AMS",
+        "stato": "Controlli doganali completati, in attesa di proseguire"
+      },
+      {
+        "data": "2026-12-16 10:52:26",
+        "luogo": "AMS",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
         "data": "2026-12-14 14:32:58",
         "luogo": "AMS",
         "stato": "Controllo della dogana in corso"
