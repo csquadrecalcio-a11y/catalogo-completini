@@ -14736,7 +14736,23 @@
     ],
     "tracking_cina": "",
     "fornitore": "",
-    "eventi_cina": [],
+    "eventi_cina": [
+      {
+        "data": "2026-12-17 16:58:55",
+        "luogo": "",
+        "stato": "Partito per l'aeroporto"
+      },
+      {
+        "data": "2026-12-17 08:35:19",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-12-17 00:24:54",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
     "eventi_corriere": []
   },
   "CSC-2026-0640": {
