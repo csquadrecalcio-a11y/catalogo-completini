@@ -11670,6 +11670,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-17 16:33:20",
+        "luogo": "AMS",
+        "stato": "Arrivato in Europa, ora prosegue per l'Italia"
+      },
+      {
+        "data": "2026-12-16 16:13:37",
+        "luogo": "",
+        "stato": "Volo partito, 17"
+      },
+      {
         "data": "2026-12-11 22:38:10",
         "luogo": "",
         "stato": "Prima tratta arrivata, prossimo volo previsto il 16"
