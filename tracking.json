@@ -12653,9 +12653,9 @@
     ]
   },
   "CSC-2026-0603": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-03",
-    "data_consegna": "",
+    "data_consegna": "2026-12-17 18:44:52",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10302107",
     "corriere_2": "",
@@ -12730,6 +12730,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-17 11:11",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
       {
         "data": "2026-12-17 08:51",
         "luogo": "",
