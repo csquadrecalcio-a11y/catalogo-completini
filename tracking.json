@@ -13306,7 +13306,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-17 13:07",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0611": {
     "stato": "spedito",
@@ -13379,7 +13385,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-17 12:45",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0612": {
     "stato": "spedito",
