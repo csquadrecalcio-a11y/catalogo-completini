@@ -14870,6 +14870,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-17 23:04:57",
+        "luogo": "",
+        "stato": "Volo prenotato, partenza prevista il 19"
+      },
+      {
         "data": "2026-12-17 18:59:52",
         "luogo": "",
         "stato": "In aeroporto, in attesa del volo"
