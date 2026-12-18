@@ -5577,7 +5577,7 @@
     "eventi_corriere": []
   },
   "CSC-2026-0528": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-11-22",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -5663,6 +5663,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-18 14:00",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-18 05:44",
         "luogo": "MONZA (MB)",
