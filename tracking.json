@@ -11872,9 +11872,9 @@
     ]
   },
   "CSC-2026-0598": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-01",
-    "data_consegna": "",
+    "data_consegna": "2026-12-18 17:30:16",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10288986",
     "corriere_2": "",
@@ -11953,6 +11953,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-18 16:35",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-18 16:34",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-10 02:31",
         "luogo": "ROMA (RM)",
