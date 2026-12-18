@@ -13234,8 +13234,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-17 10:12",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-17 18:07",
+        "luogo": "SESTO FIORENTINO (FI)",
         "stato": "La spedizione è in transito"
       }
     ]
@@ -14210,6 +14210,11 @@
     "tracking_cina": "",
     "fornitore": "",
     "eventi_cina": [
+      {
+        "data": "2026-12-18 09:33:31",
+        "luogo": "",
+        "stato": "Volo partito, arrivo in Europa previsto il 18"
+      },
       {
         "data": "2026-12-17 15:34:45",
         "luogo": "",
