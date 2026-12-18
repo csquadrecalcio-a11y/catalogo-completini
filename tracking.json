@@ -12654,9 +12654,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0607": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-07",
-    "data_consegna": "",
+    "data_consegna": "2026-12-18 18:09:23",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10326671",
     "corriere_2": "",
@@ -12737,7 +12737,17 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-18 05:57",
+        "data": "2026-12-18 15:55",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-18 13:06",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-18 10:47",
         "luogo": "LUCCA (LU)",
         "stato": "La spedizione è in transito"
       }
