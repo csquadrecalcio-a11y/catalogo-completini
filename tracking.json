@@ -12651,7 +12651,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-18 09:52",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0607": {
     "stato": "consegnato",
@@ -12826,8 +12832,8 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-17 13:12",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-18 16:09",
+        "luogo": "ELMAS (CA)",
         "stato": "La spedizione è in transito"
       }
     ]
