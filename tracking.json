@@ -13469,6 +13469,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-18 16:33:00",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-16 23:22:48",
         "luogo": "AMS",
         "stato": "Ripartito verso l'Italia"
@@ -13519,7 +13524,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-18 09:33",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0617": {
     "stato": "spedito",
