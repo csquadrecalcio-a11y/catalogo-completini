@@ -13370,6 +13370,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-19 02:02:01",
+        "luogo": "SESTO FIORENTINO (FI)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-18 19:03:00",
+        "luogo": "BENTIVOGLIO (BO)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-16 21:55:20",
         "luogo": "AMS",
         "stato": "Ripartito verso l'Italia"
@@ -13430,7 +13440,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-18 19:02",
+        "luogo": "SESTO FIORENTINO (FI)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0616": {
     "stato": "spedito",
