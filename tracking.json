@@ -5577,9 +5577,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0528": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-11-22",
-    "data_consegna": "",
+    "data_consegna": "2026-12-18 17:50",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10197160",
     "corriere_2": "",
@@ -5663,6 +5663,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-18 17:50",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
       {
         "data": "2026-12-18 14:00",
         "luogo": "",
