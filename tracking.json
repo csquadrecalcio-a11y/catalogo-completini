@@ -10850,9 +10850,9 @@
     ]
   },
   "CSC-2026-0599": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-04",
-    "data_consegna": "",
+    "data_consegna": "2026-12-21 15:07:13",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10302109",
     "corriere_2": "",
