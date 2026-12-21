@@ -13798,7 +13798,28 @@
     ],
     "tracking_cina": "",
     "fornitore": "",
-    "eventi_cina": [],
+    "eventi_cina": [
+      {
+        "data": "2026-12-21 18:30:35",
+        "luogo": "",
+        "stato": "In aeroporto, in attesa del volo"
+      },
+      {
+        "data": "2026-12-21 18:09:29",
+        "luogo": "",
+        "stato": "Partito per l'aeroporto"
+      },
+      {
+        "data": "2026-12-19 07:44:32",
+        "luogo": "",
+        "stato": "Arrivato al punto di raccolta"
+      },
+      {
+        "data": "2026-12-18 23:03:05",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
     "eventi_corriere": []
   },
   "CSC-2026-0640": {
