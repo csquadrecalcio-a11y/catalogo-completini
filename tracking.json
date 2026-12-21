@@ -11906,7 +11906,7 @@
     ]
   },
   "CSC-2026-0611": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-12-06",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -11978,8 +11978,13 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-21 03:56",
-        "luogo": "LECCE (LE)",
+        "data": "2026-12-21 11:28",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-21 10:35",
+        "luogo": "GALATONE (LE)",
         "stato": "La spedizione è in transito"
       }
     ]
