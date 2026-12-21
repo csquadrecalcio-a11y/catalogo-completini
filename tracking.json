@@ -13508,6 +13508,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-18 23:15:57",
+        "luogo": "AMS",
+        "stato": "Controlli doganali completati, in attesa di proseguire"
+      },
+      {
         "data": "2026-12-18 19:33:54",
         "luogo": "AMS",
         "stato": "Arrivato in Europa, ora prosegue per l'Italia"
