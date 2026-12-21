@@ -12085,7 +12085,7 @@
     ]
   },
   "CSC-2026-0613": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-12-06",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -12167,6 +12167,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-21 12:58",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-19 03:29",
         "luogo": "PESCHIERA BORROMEO (MI)",
