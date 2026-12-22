@@ -13043,7 +13043,13 @@
         "stato": "Dati della spedizione ricevuti"
       }
     ],
-    "eventi_corriere": []
+    "eventi_corriere": [
+      {
+        "data": "2026-12-22 06:55",
+        "luogo": "LONATE POZZOLO (VA)",
+        "stato": "La spedizione è in transito"
+      }
+    ]
   },
   "CSC-2026-0627": {
     "stato": "spedito",
