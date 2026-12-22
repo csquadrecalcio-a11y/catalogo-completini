@@ -11293,9 +11293,9 @@
     ]
   },
   "CSC-2026-0604": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-03",
-    "data_consegna": "",
+    "data_consegna": "2026-12-22 11:24",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10314433",
     "corriere_2": "",
@@ -11365,8 +11365,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-20 18:16",
-        "luogo": "MODUGNO (BA)",
+        "data": "2026-12-22 11:24",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-22 10:51",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-22 03:01",
+        "luogo": "FOGGIA (FG)",
         "stato": "La spedizione è in transito"
       }
     ]
