@@ -12289,9 +12289,9 @@
     ]
   },
   "CSC-2026-0615": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-07",
-    "data_consegna": "",
+    "data_consegna": "2026-12-22 21:43:56",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10341880",
     "corriere_2": "",
@@ -12380,6 +12380,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-22 14:01",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
       {
         "data": "2026-12-22 10:27",
         "luogo": "",
