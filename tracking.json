@@ -13350,9 +13350,9 @@
     ]
   },
   "CSC-2026-0632": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-14",
-    "data_consegna": "",
+    "data_consegna": "2026-12-22 11:26:35",
     "corriere": "DHL",
     "tracking": "CB060003123DE",
     "corriere_2": "",
