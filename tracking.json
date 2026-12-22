@@ -12200,9 +12200,9 @@
     ]
   },
   "CSC-2026-0614": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-08",
-    "data_consegna": "",
+    "data_consegna": "2026-12-22 21:27:47",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10342479",
     "corriere_2": "",
@@ -12271,6 +12271,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-22 17:52",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-22 14:35",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-22 06:59",
         "luogo": "NAPOLI (NA)",
