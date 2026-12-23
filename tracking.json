@@ -8755,9 +8755,9 @@
     ]
   },
   "CSC-2026-0574": {
-    "stato": "in_consegna",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-04",
-    "data_consegna": "",
+    "data_consegna": "2026-12-23 18:49:18",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10256119",
     "corriere_2": "",
@@ -8822,9 +8822,14 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-23 09:54",
+        "data": "2026-12-23 13:07",
         "luogo": "",
-        "stato": "La spedizione è in consegna"
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-23 12:12",
+        "luogo": "",
+        "stato": "Consegna non andata a buon fine per destinatario assente. qualora previsto, sarà effettuato un nuovo tentativo di consegna il giorno lavorativo successivo."
       },
       {
         "data": "2026-12-21 06:40",
