@@ -13160,9 +13160,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0629": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-14",
-    "data_consegna": "",
+    "data_consegna": "2026-12-23 12:11:44",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10394571",
     "corriere_2": "",
@@ -13232,8 +13232,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-22 22:11",
-        "luogo": "FARA IN SABINA (RI)",
+        "data": "2026-12-23 12:00",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-23 10:22",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-23 03:31",
+        "luogo": "ROMA (RM)",
         "stato": "La spedizione è in transito"
       }
     ]
