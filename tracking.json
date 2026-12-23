@@ -8755,7 +8755,7 @@
     ]
   },
   "CSC-2026-0574": {
-    "stato": "spedito",
+    "stato": "in_consegna",
     "data_spedizione": "2026-12-04",
     "data_consegna": "",
     "corriere": "Poste Italiane",
@@ -8821,6 +8821,11 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-23 09:54",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-21 06:40",
         "luogo": "NAPOLI (NA)",
