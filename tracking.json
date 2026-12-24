@@ -12408,9 +12408,9 @@
     ]
   },
   "CSC-2026-0616": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-09",
-    "data_consegna": "",
+    "data_consegna": "2026-12-24 19:08:58",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10373199",
     "corriere_2": "",
@@ -12485,7 +12485,17 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-21 02:25",
+        "data": "2026-12-24 13:44",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-24 10:22",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-24 07:43",
         "luogo": "MODUGNO (BA)",
         "stato": "La spedizione è in transito"
       }
