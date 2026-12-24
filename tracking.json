@@ -12868,9 +12868,9 @@
     ]
   },
   "CSC-2026-0621": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-09",
-    "data_consegna": "",
+    "data_consegna": "2026-12-24 19:09:01",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10373192",
     "corriere_2": "",
@@ -12940,7 +12940,22 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-23 11:05",
+        "data": "2026-12-24 09:36",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-24 09:00",
+        "luogo": "BRONTE (CT)",
+        "stato": "La spedizione è in transito"
+      },
+      {
+        "data": "2026-12-24 08:46",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-24 04:58",
         "luogo": "CATANIA (CT)",
         "stato": "La spedizione è in transito"
       }
