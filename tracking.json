@@ -13069,9 +13069,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0625": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-14",
-    "data_consegna": "",
+    "data_consegna": "2026-12-24 19:09:09",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10394569",
     "corriere_2": "",
@@ -13141,8 +13141,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-23 16:16",
-        "luogo": "ELMAS (CA)",
+        "data": "2026-12-24 11:15",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-24 09:22",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-24 08:42",
+        "luogo": "ASSEMINI (CA)",
         "stato": "La spedizione è in transito"
       }
     ]
