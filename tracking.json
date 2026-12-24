@@ -13750,9 +13750,9 @@
     ]
   },
   "CSC-2026-0636": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-14",
-    "data_consegna": "",
+    "data_consegna": "2026-12-24 19:09:24",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10403663",
     "corriere_2": "",
@@ -13817,7 +13817,17 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-23 18:14",
+        "data": "2026-12-24 15:04",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-24 11:13",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-24 00:32",
         "luogo": "SESTO FIORENTINO (FI)",
         "stato": "La spedizione è in transito"
       }
