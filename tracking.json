@@ -12962,9 +12962,9 @@
     ]
   },
   "CSC-2026-0623": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-14",
-    "data_consegna": "",
+    "data_consegna": "2026-12-24 19:09:04",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10373190",
     "corriere_2": "",
@@ -13029,8 +13029,18 @@
     ],
     "eventi_corriere": [
       {
-        "data": "2026-12-23 09:38",
-        "luogo": "BENTIVOGLIO (BO)",
+        "data": "2026-12-24 14:41",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-24 11:23",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-24 05:21",
+        "luogo": "MANTOVA (MN)",
         "stato": "La spedizione è in transito"
       }
     ]
