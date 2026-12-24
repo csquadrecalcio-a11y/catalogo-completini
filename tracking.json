@@ -13661,9 +13661,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0635": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-14",
-    "data_consegna": "",
+    "data_consegna": "2026-12-24 19:09:22",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10394577",
     "corriere_2": "",
@@ -13732,6 +13732,16 @@
       }
     ],
     "eventi_corriere": [
+      {
+        "data": "2026-12-24 14:12",
+        "luogo": "",
+        "stato": "La spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-24 10:59",
+        "luogo": "",
+        "stato": "La spedizione è in consegna"
+      },
       {
         "data": "2026-12-23 05:58",
         "luogo": "SALERNO (SA)",
