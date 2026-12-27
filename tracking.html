@@ -822,7 +822,17 @@ function buildCard(cod, o){
         + `<div style="font-size:11px;opacity:.7;text-align:center">Se Poste non trova ancora niente, il pacco non è ancora arrivato in Italia</div></div>`;
     })()}
     ${(()=>{
-      const etaAll = estraiEta([...(o.eventi_cina||[]),...(o.eventi_corriere||[])]);
+      const movimenti = [...(o.eventi_cina||[]),...(o.eventi_corriere||[])];
+      // Pacco spedito oltre i 15 giorni lavorativi: al posto della finestra ormai passata, le scuse (senza nuove date)
+      const primo = movimenti.map(e => (e && e.data) ? String(e.data).slice(0,10) : "").filter(Boolean).sort()[0]
+                    || String(o.data_spedizione || "").slice(0,10);
+      const fine = primo ? dataLavorativa(primo, 15) : null;
+      const oggi = new Date(); oggi.setHours(0,0,0,0);
+      if(o.stato === "spedito" && fine && fine.setHours(0,0,0,0) < oggi){
+        const periodo = oggi < new Date(2027,0,11) ? "Nel periodo delle feste" : "In questo periodo";
+        return `<div class="eta-banner"><div class="eta-icon">⏳</div><div><div class="eta-label">Ci scusiamo per il ritardo</div><div style="font-size:13px;line-height:1.55">${periodo} le spedizioni stanno impiegando più del previsto. Il tuo pacco lo stiamo seguendo e aggiorniamo il tracking ogni giorno. Per qualsiasi dubbio <a href="https://wa.me/447727750265" style="color:var(--volt)">scrivici</a>.</div></div></div>`;
+      }
+      const etaAll = estraiEta(movimenti);
       return (etaAll && o.stato !== "consegnato")
         ? `<div class="eta-banner"><div class="eta-icon">📅</div><div><div class="eta-label">Consegna prevista</div><div class="eta-value">${etaAll}</div></div></div>`
         : "";
