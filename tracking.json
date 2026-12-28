@@ -13039,7 +13039,43 @@
     ],
     "tracking_cina": "",
     "fornitore": "",
-    "eventi_cina": [],
+    "eventi_cina": [
+      {
+        "data": "2026-12-28 06:39",
+        "luogo": "Centro di smistamento",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
+        "data": "2026-12-25 18:17",
+        "luogo": "",
+        "stato": "Pacco ricevuto in magazzino"
+      },
+      {
+        "data": "2026-12-25 17:41",
+        "luogo": "Centro di smistamento",
+        "stato": "Codice di tracciamento assegnato"
+      },
+      {
+        "data": "2026-12-25 17:41",
+        "luogo": "Centro di smistamento",
+        "stato": "Spedizione preannunciata"
+      },
+      {
+        "data": "2026-12-25 17:41",
+        "luogo": "Centro di smistamento",
+        "stato": "Ordine registrato"
+      },
+      {
+        "data": "2026-12-25 10:50",
+        "luogo": "Italia",
+        "stato": "Spedizione registrata dal mittente"
+      },
+      {
+        "data": "2026-12-25 09:41",
+        "luogo": "",
+        "stato": "Dati della spedizione ricevuti"
+      }
+    ],
     "eventi_corriere": []
   },
   "CSC-2026-0645": {
