@@ -12384,9 +12384,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0633": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-14",
-    "data_consegna": "",
+    "data_consegna": "2026-12-30 10:00:13",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10394575",
     "corriere_2": "",
