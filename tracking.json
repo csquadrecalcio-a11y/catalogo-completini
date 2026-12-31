@@ -12802,6 +12802,26 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-30 18:57:26",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-30 18:13:54",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-30 13:16:51",
+        "luogo": "ROMA (RM)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-30 13:16:51",
+        "luogo": "ROMA (RM)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-29 20:19:00",
         "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
