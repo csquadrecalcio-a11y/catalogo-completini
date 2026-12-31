@@ -12388,6 +12388,26 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-30 21:55:31",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-30 18:39:44",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-30 18:39:44",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-30 17:19:14",
+        "luogo": "FORLI' (FC)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-29 20:02:00",
         "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
