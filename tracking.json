@@ -8932,6 +8932,31 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-31 20:13:02",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-31 17:44:53",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-31 12:53:00",
+        "luogo": "ASSEMINI (CA)",
+        "stato": "In transito"
+      },
+      {
+        "data": "2026-12-31 12:53:00",
+        "luogo": "ASSEMINI (CA)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-30 23:32:09",
+        "luogo": "ELMAS (CA)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-29 20:07:00",
         "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
