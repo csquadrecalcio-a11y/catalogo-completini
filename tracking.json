@@ -12880,9 +12880,9 @@
     "eventi_corriere": []
   },
   "CSC-2026-0642": {
-    "stato": "spedito",
+    "stato": "consegnato",
     "data_spedizione": "2026-12-21",
-    "data_consegna": "",
+    "data_consegna": "2026-12-31 17:07:22",
     "corriere": "Poste Italiane",
     "tracking": "5P73D10461263",
     "corriere_2": "",
