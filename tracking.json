@@ -12900,6 +12900,26 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-30 20:33:22",
+        "luogo": "",
+        "stato": "Consegnata, la spedizione è stata consegnata"
+      },
+      {
+        "data": "2026-12-30 16:46:50",
+        "luogo": "",
+        "stato": "In consegna, la spedizione è in consegna"
+      },
+      {
+        "data": "2026-12-30 16:46:50",
+        "luogo": "",
+        "stato": "In consegna"
+      },
+      {
+        "data": "2026-12-30 11:49:29",
+        "luogo": "FIUMICINO (RM)",
+        "stato": "In transito"
+      },
+      {
         "data": "2026-12-29 14:16:00",
         "luogo": "BENTIVOGLIO (BO)",
         "stato": "In transito, la spedizione è in transito"
