@@ -12958,6 +12958,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-31 10:05:15",
+        "luogo": "MODUGNO (BA)",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
+        "data": "2026-12-30 22:30:38",
+        "luogo": "Centro Operativo Postale",
+        "stato": "In transito, la spedizione è in transito"
+      },
+      {
         "data": "2026-12-27 09:00:00",
         "luogo": "AMS",
         "stato": "Ripartito verso l'Italia"
