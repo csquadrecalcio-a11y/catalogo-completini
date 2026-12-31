@@ -13651,6 +13651,11 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2026-12-31 04:24",
+        "luogo": "Centro di smistamento",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
         "data": "2026-12-24 20:20",
         "luogo": "",
         "stato": "Pacco ricevuto in magazzino"
