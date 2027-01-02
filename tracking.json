@@ -13690,6 +13690,16 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2027-01-01 07:32",
+        "luogo": "",
+        "stato": "03/01 Volo"
+      },
+      {
+        "data": "2027-01-01 07:05",
+        "luogo": "",
+        "stato": "Dichiarazione doganale"
+      },
+      {
         "data": "2026-12-31 04:24",
         "luogo": "Centro di smistamento",
         "stato": "Aggiornamento dal corriere"
