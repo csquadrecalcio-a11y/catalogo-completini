@@ -13091,6 +13091,21 @@
     "fornitore": "",
     "eventi_cina": [
       {
+        "data": "2027-01-01 03:32",
+        "luogo": "Germania",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
+        "data": "2026-12-31 07:25",
+        "luogo": "AMS",
+        "stato": "Aggiornamento dal corriere"
+      },
+      {
+        "data": "2026-12-31 03:10",
+        "luogo": "AMS",
+        "stato": "Sdoganamento in corso"
+      },
+      {
         "data": "2026-12-30 07:18",
         "luogo": "AMS",
         "stato": "Aggiornamento dal corriere"
